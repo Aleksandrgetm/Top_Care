@@ -255,6 +255,8 @@ const serviceCards = [
         icon: 'paving',
         image: '/images/teritorijas-labiekartosana-darbi.jpeg',
         alt: 'Bruģēšanas un labiekārtošanas darbi Latvijā',
+        link: '/pakalpojumi/brugesana',
+        linkText: 'Vairāk par bruģēšanu',
         items: [
             'Bruģa ieklāšana',
             'Apmaļu uzstādīšana',
@@ -345,6 +347,53 @@ const companyValues = [
         description: getPageValue('par-mums', 'value_3_text', 'Veidojam ilgtermiņa sadarbību ar klientiem visā Latvijā.'),
     },
 ];
+
+const pavingPage = {
+    services: [
+        { title: 'Bruģa ieklāšana', text: 'Betona bruģakmens un plātņu ieklāšana pagalmos, celiņos, piebraucamajos ceļos un laukumos.' },
+        { title: 'Pamatnes izbūve', text: 'Grunts izrakšana, šķembu un smilts kārtas, blīvēšana. No pamatnes atkarīgs, vai segums neiesēdīsies.' },
+        { title: 'Apmaļu uzstādīšana', text: 'Apmales notur bruģi vietā un skaidri iezīmē celiņus, zālienu un stāvvietas.' },
+        { title: 'Drenāžas risinājumi', text: 'Pareizi kritumi un ūdens novadīšana, lai lietus ūdens nekrātos uz seguma un pie ēkas.' },
+        { title: 'Ceļu un stāvlaukumu izbūve', text: 'Piebraucamie ceļi un stāvlaukumi, kas paredzēti automašīnu slodzei.' },
+        { title: 'Terases un āra konstrukcijas', text: 'Terases un citi labiekārtošanas elementi, kas papildina bruģēto teritoriju.' },
+    ],
+    places: [
+        { title: 'Privātmājas', text: 'Pagalmi, celiņi, terases un piebraucamie ceļi.' },
+        { title: 'Komercobjekti', text: 'Stāvlaukumi, ietves un teritorijas ap ēkām.' },
+        { title: 'Daudzdzīvokļu mājas', text: 'Pagalmu un ietvju atjaunošana sadarbībā ar namu apsaimniekotājiem.' },
+    ],
+    priceFactors: [
+        'Laukuma platība un forma: jo vairāk griezumu un līkumu, jo vairāk darba.',
+        'Grunts un pamatnes sagatavošana: rakšanas dziļums, šķembu un smilts kārtu biezums, blīvēšana.',
+        'Bruģakmens veids, biezums un raksts.',
+        'Apmales, kāpnes, drenāža un ūdens novadīšana.',
+        'Vecā seguma demontāža un grunts izvešana.',
+        'Piekļuve objektam ar tehniku.',
+    ],
+    faq: [
+        {
+            question: 'Cik maksā bruģa ieklāšana par m²?',
+            answer: 'Cena par m² ir atkarīga no pamatnes sagatavošanas, izvēlētā bruģa, laukuma formas un apjoma. Pēc bezmaksas apskates sagatavojam precīzu tāmi ar izmaksām par m², lai nebūtu negaidītu papildu izdevumu.',
+        },
+        {
+            question: 'Vai pamatnes izbūve ir iekļauta darbos?',
+            answer: 'Jā. Pamatnes izbūve ir bruģēšanas darbu daļa: tieši tā nosaka, vai segums ilgi paliks līdzens un neiesēdīsies.',
+        },
+        {
+            question: 'Cik ilgi notiek bruģēšanas darbi?',
+            answer: 'Tas atkarīgs no laukuma lieluma, pamatnes darbu apjoma un laikapstākļiem. Darbu termiņu norādām piedāvājumā pēc objekta apskates.',
+        },
+        {
+            question: 'Kur jūs strādājat?',
+            answer: 'Bruģēšanas un labiekārtošanas darbus veicam visā Latvijā.',
+        },
+    ],
+    articles: [
+        { title: 'Bruģēšanas darbu cenas un izmaksu faktori', href: '/blogs?post=brugesanas-darbu-cenas' },
+        { title: 'Bruģēšana: bruģa ieklāšana un flīzēšana', href: '/blogs?post=brugesana-bruga-ieklasana-un-flizesana' },
+        { title: 'Bruģis vai asfalts: seguma izvēle īpašumam', href: '/blogs?post=brugis-vai-asfalts-seguma-izvele-ipasumam' },
+    ],
+};
 
 const workApproachSteps = [
     {
@@ -575,55 +624,13 @@ const contactSuccessMessage = ref('');
 const contactSubmitError = ref('');
 const isSubmittingContactForm = ref(false);
 
-const pageMeta = {
-    '/blogs': {
-        title: 'Blogs | Jaunumi un noderīgi raksti | Top Care Group',
-        description: 'Padomi, aktualitātes un noderīga informācija par būvniecību, renovāciju un īpašumu uzturēšanu.',
-        canonical: '/blogs',
-    },
-    '/': {
-        title: 'Top Care Group | Būvniecība, renovācija un īpašumu uzturēšana',
-        description: 'SIA Top Care Group nodrošina būvniecības, renovācijas un īpašumu uzturēšanas pakalpojumus privātpersonām, uzņēmumiem un namu apsaimniekotājiem visā Latvijā.',
-        canonical: '/',
-    },
-    '/pakalpojumi': {
-        title: 'Top Care Group pakalpojumi | Renovācija, fasādes, jumti un labiekārtošana',
-        description: 'Apskatiet Top Care Group pakalpojumus: renovācijas un iekšdarbus, fasāžu atjaunošanu, jumtu darbus, bruģēšanu un īpašumu uzturēšanu.',
-        canonical: '/pakalpojumi',
-    },
-    '/galerija': {
-        title: 'Top Care Group galerija | Darbi un ikdienas process',
-        description: 'Apskatiet Top Care Group paveiktos darbus, darba procesu un ikdienas objektos visā Latvijā.',
-        canonical: '/galerija',
-    },
-    '/par-mums': {
-        title: 'Par Top Care Group | Pieredzējusi komanda visā Latvijā',
-        description: 'Top Care Group ir Latvijas uzņēmums ar pieredzējušu komandu, kas strādā pie būvniecības, renovācijas un īpašumu uzturēšanas projektiem visā Latvijā.',
-        canonical: '/par-mums',
-    },
-    '/pirms-pec': {
-        title: 'Top Care Group pirms un pēc | Redzami rezultāti objektos',
-        description: 'Apskatiet redzamus fasāžu un jumtu darbu rezultātus pirms un pēc Top Care Group paveiktajiem darbiem.',
-        canonical: '/pirms-pec',
-    },
-    '/kontakti': {
-        title: 'Top Care Group kontakti | Sazinieties un saņemiet piedāvājumu',
-        description: 'Sazinieties ar Top Care Group par būvniecības, renovācijas, jumtu, fasāžu un īpašumu uzturēšanas darbiem visā Latvijā.',
-        canonical: '/kontakti',
-    },
-    '/privatuma-politika': {
-        title: 'Privātuma politika | Top Care Group',
-        description: 'Privātuma politika un informācija par personas datu apstrādi uzņēmumā Top Care Group.',
-        canonical: '/privatuma-politika',
-    },
-};
-
 const heroStyle = computed(() => ({
     transform: `translateY(${heroOffset.value * 0.14}px) scale(${1 + Math.min(heroOffset.value / 7000, 0.02)})`,
 }));
 
 const isHomePage = computed(() => currentPath === '/');
 const isServicesPage = computed(() => currentPath === '/pakalpojumi');
+const isPavingPage = computed(() => currentPath === '/pakalpojumi/brugesana');
 const isGalleryPage = computed(() => currentPath === '/galerija');
 const isAboutPage = computed(() => currentPath === '/par-mums');
 const isBeforeAfterPage = computed(() => currentPath === '/pirms-pec');
@@ -852,24 +859,6 @@ onMounted(() => {
         hasMarketingConsent,
         openCookiePreferences,
     };
-
-    const meta = pageMeta[currentPath];
-
-    if (meta) {
-        document.title = meta.title;
-
-        const descriptionTag = document.querySelector('meta[name="description"]');
-        const ogDescriptionTag = document.querySelector('meta[property="og:description"]');
-        const ogTitleTag = document.querySelector('meta[property="og:title"]');
-        const canonicalTag = document.querySelector('link[rel="canonical"]');
-
-        descriptionTag?.setAttribute('content', meta.description);
-        ogDescriptionTag?.setAttribute('content', meta.description);
-        ogTitleTag?.setAttribute('content', meta.title);
-        if (currentPath !== '/blogs' || !new URLSearchParams(window.location.search).has('post')) {
-            canonicalTag?.setAttribute('href', new URL(meta.canonical, window.location.origin).toString());
-        }
-    }
 
     revealObserver = new IntersectionObserver(
         (entries) => {
@@ -1223,6 +1212,9 @@ onBeforeUnmount(() => {
                                 </div>
                                 <h3 class="mt-6 text-lg font-semibold text-[#12261f]">{{ service.title }}</h3>
                                 <p class="mt-4 text-sm leading-7 text-[#5b6a63]">{{ service.description }}</p>
+                                <a v-if="service.link" :href="service.link" class="mt-auto pt-5 text-sm font-semibold text-[#06402B] underline-offset-4 hover:underline">
+                                    {{ service.linkText }} →
+                                </a>
                             </article>
                         </div>
                     </div>
@@ -1274,7 +1266,122 @@ onBeforeUnmount(() => {
                                         <span>{{ item }}</span>
                                     </li>
                                 </ul>
+                                <a
+                                    v-if="service.link"
+                                    :href="service.link"
+                                    class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#06402B] underline-offset-4 hover:underline"
+                                >
+                                    {{ service.linkText }} →
+                                </a>
                             </article>
+                        </div>
+                    </div>
+                </section>
+            </template>
+
+            <template v-else-if="isPavingPage">
+                <section class="bg-[#f7faf7] pt-36 pb-20 sm:pt-40">
+                    <div class="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10">
+                        <div data-reveal class="reveal max-w-[860px]">
+                            <nav aria-label="Navigācija" class="text-sm text-[#60716a]">
+                                <a href="/" class="hover:underline">Sākums</a> /
+                                <a href="/pakalpojumi" class="hover:underline">Pakalpojumi</a> /
+                                <span>Bruģēšana</span>
+                            </nav>
+                            <p class="section-kicker mt-6">BRUĢĒŠANA UN LABIEKĀRTOŠANA</p>
+                            <h1 class="section-title mt-4">Bruģēšana un bruģa ieklāšana visā Latvijā</h1>
+                            <p class="mt-6 max-w-[620px] text-base leading-8 text-[#56665f]">
+                                Ieklājam bruģi pagalmiem, celiņiem, piebraucamajiem ceļiem, stāvlaukumiem un komercobjektu teritorijām.
+                                Darbu sākam ar pamatnes izbūvi, jo tieši tā nosaka, cik ilgi segums kalpos bez iesēdumiem un plaisām.
+                            </p>
+                            <div class="mt-8 flex flex-wrap gap-3">
+                                <a href="/kontakti" class="rounded-full bg-[#06402B] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#0a5539]">Saņemt bruģēšanas tāmi</a>
+                                <a href="https://wa.me/37128842265" class="rounded-full border border-[#06402B]/20 px-6 py-3.5 text-sm font-semibold text-[#06402B] transition hover:bg-white">Sazināties WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-white py-20">
+                    <div class="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10">
+                        <h2 data-reveal class="reveal section-title max-w-[720px]">Ko ietver bruģēšanas darbi</h2>
+                        <div class="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+                            <article
+                                v-for="item in pavingPage.services"
+                                :key="item.title"
+                                data-reveal
+                                class="reveal rounded-[1.6rem] border border-[#06402B]/8 bg-[#f7faf7] p-7"
+                            >
+                                <h3 class="text-xl font-semibold text-[#12261f]">{{ item.title }}</h3>
+                                <p class="mt-3 text-sm leading-7 text-[#5b6a63]">{{ item.text }}</p>
+                            </article>
+                        </div>
+
+                        <h2 data-reveal class="reveal section-title mt-20 max-w-[720px]">Kur ieklājam bruģi</h2>
+                        <div class="mt-10 grid gap-5 md:grid-cols-3">
+                            <article v-for="place in pavingPage.places" :key="place.title" data-reveal class="reveal rounded-[1.6rem] border border-[#06402B]/8 p-7">
+                                <h3 class="text-xl font-semibold text-[#12261f]">{{ place.title }}</h3>
+                                <p class="mt-3 text-sm leading-7 text-[#5b6a63]">{{ place.text }}</p>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-[#f7faf7] py-20">
+                    <div class="mx-auto grid max-w-[1320px] gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:px-10">
+                        <div data-reveal class="reveal">
+                            <h2 class="section-title">Kas ietekmē bruģēšanas cenu par m²</h2>
+                            <ul class="mt-8 space-y-4 text-base leading-8 text-[#56665f]">
+                                <li v-for="factor in pavingPage.priceFactors" :key="factor" class="flex gap-3">
+                                    <span class="mt-1 text-[#BFD730]">•</span>
+                                    <span>{{ factor }}</span>
+                                </li>
+                            </ul>
+                            <p class="mt-8 text-base leading-8 text-[#12261f]">
+                                Precīzu cenu par m² nosakām pēc objekta apskates, un apskate ir bez maksas.
+                            </p>
+                        </div>
+                        <div data-reveal class="reveal">
+                            <h2 class="section-title">Darba gaita</h2>
+                            <ol class="mt-8 space-y-5">
+                                <li v-for="step in workApproachSteps" :key="step.number" class="flex gap-5 rounded-[1.4rem] bg-white p-6">
+                                    <span class="font-display text-2xl font-bold text-[#BFD730]">{{ step.number }}</span>
+                                    <div>
+                                        <h3 class="text-lg font-semibold text-[#12261f]">{{ step.title }}</h3>
+                                        <p class="mt-1 text-sm leading-7 text-[#5b6a63]">{{ step.description }}</p>
+                                    </div>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-white py-20">
+                    <div class="mx-auto max-w-[920px] px-5 sm:px-8">
+                        <h2 data-reveal class="reveal section-title">Biežāk uzdotie jautājumi par bruģēšanu</h2>
+                        <div class="mt-10 space-y-4">
+                            <details v-for="item in pavingPage.faq" :key="item.question" class="rounded-[1.4rem] border border-[#06402B]/10 p-6" open>
+                                <summary class="cursor-pointer text-lg font-semibold text-[#12261f]">
+                                    <h3 class="inline">{{ item.question }}</h3>
+                                </summary>
+                                <p class="mt-3 text-base leading-8 text-[#56665f]">{{ item.answer }}</p>
+                            </details>
+                        </div>
+
+                        <h2 data-reveal class="reveal section-title mt-16">Noderīgi raksti par bruģēšanu</h2>
+                        <ul class="mt-6 space-y-3">
+                            <li v-for="article in pavingPage.articles" :key="article.href">
+                                <a :href="article.href" class="text-base font-semibold text-[#06402B] underline-offset-4 hover:underline">{{ article.title }} →</a>
+                            </li>
+                        </ul>
+
+                        <div class="mt-16 rounded-[1.9rem] bg-[#06402B] p-8 text-white sm:p-10">
+                            <h2 class="text-2xl font-semibold sm:text-3xl">Plānojat bruģēt pagalmu vai stāvlaukumu?</h2>
+                            <p class="mt-3 text-base leading-8 text-white/80">Pastāstiet par objektu, un mēs vienosimies par bezmaksas apskati un sagatavosim tāmi.</p>
+                            <div class="mt-6 flex flex-wrap gap-3">
+                                <a href="/kontakti" class="rounded-full bg-[#BFD730] px-6 py-3.5 text-sm font-semibold text-[#0f241d]">Saņemt piedāvājumu</a>
+                                <a href="tel:+37128842265" class="rounded-full border border-white/30 px-6 py-3.5 text-sm font-semibold text-white">+371 28842265</a>
+                            </div>
                         </div>
                     </div>
                 </section>
