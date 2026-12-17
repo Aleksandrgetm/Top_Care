@@ -8,120 +8,39 @@ use App\Http\Controllers\ContactController;
 use App\Models\BeforeAfterItem;
 use App\Models\GalleryImage;
 use App\Models\Page;
+use App\Support\Seo;
+use App\Support\SoroBlog;
+use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Facades\Storage;
 
-$pages = [
-    '/blogs' => [
-        'title' => 'Blogs | Jaunumi un noderīgi raksti | Top Care Group',
-        'description' => 'Padomi, aktualitātes un noderīga informācija par būvniecību, renovāciju un īpašumu uzturēšanu.',
-        'canonical' => '/blogs',
-    ],
-    '/' => [
-        'page_slug' => 'sakums',
-        'title' => 'Top Care Group | Buvnieciba, renovacija un ipasumu uzturesana Latvija',
-        'description' => 'SIA Top Care Group nodrosina buvniecibas, renovacijas un ipasumu uzturesanas pakalpojumus privatpersonam, uznemumiem un namu apsaimniekotajiem visa Latvija.',
-        'canonical' => '/',
-    ],
-    '/pakalpojumi' => [
-        'page_slug' => 'pakalpojumi',
-        'title' => 'Top Care Group pakalpojumi | Renovacija, fasades, jumti un labiekartosana',
-        'description' => 'Apskatiet Top Care Group pakalpojumus: renovacijas un ieksdarbus, fasazu atjaunosanu, jumtu darbus, brugesanu, labiekartosanu un ipasumu uzturesanu.',
-        'canonical' => '/pakalpojumi',
-    ],
-    '/galerija' => [
-        'page_slug' => 'galerija',
-        'title' => 'Top Care Group galerija | Darbi un ikdienas process',
-        'description' => 'Apskatiet Top Care Group paveiktos darbus, darba procesu un ikdienas objektos visa Latvija.',
-        'canonical' => '/galerija',
-    ],
-    '/par-mums' => [
-        'page_slug' => 'par-mums',
-        'title' => 'Par Top Care Group | Pieredzejusi komanda visa Latvija',
-        'description' => 'Top Care Group ir Latvijas uznemums ar pieredzejusu komandu, kas strada pie buvniecibas, renovacijas un ipasumu uzturesanas projektiem visa Latvija.',
-        'canonical' => '/par-mums',
-    ],
-    '/pirms-pec' => [
-        'page_slug' => 'pirms-pec',
-        'title' => 'Top Care Group pirms un pec | Redzami rezultati objektos',
-        'description' => 'Apskatiet Top Care Group paveikto darbu rezultatus fasazu un jumtu objektos pirms un pec darbu izpildes.',
-        'canonical' => '/pirms-pec',
-    ],
-    '/kontakti' => [
-        'page_slug' => 'kontakti',
-        'title' => 'Top Care Group kontakti | Sanemiet piedavajumu',
-        'description' => 'Sazinieties ar Top Care Group par renovacijas, fasazu, jumtu, brugesanas, labiekartosanas un ipasumu uzturesanas darbiem visa Latvija.',
-        'canonical' => '/kontakti',
-    ],
-    '/privatuma-politika' => [
-        'page_slug' => 'privatuma-politika',
-        'title' => 'Privatuma politika | Top Care Group',
-        'description' => 'Privatuma politika un informacija par personas datu apstradi uznemuma Top Care Group.',
-        'canonical' => '/privatuma-politika',
-    ],
-];
+Route::get('/sitemap.xml', function (SoroBlog $blog) {
+    $urls = collect(config('seo.pages'))
+        ->map(fn (array $meta, string $path) => [
+            'loc' => Seo::url($path),
+            'lastmod' => null,
+            'changefreq' => $meta['changefreq'] ?? 'monthly',
+            'priority' => $meta['priority'] ?? '0.5',
+        ])
+        ->values();
 
-Route::get('/sitemap.xml', function () {
-    $today = now()->toDateString();
-    $urls = [
-        [
-            'loc' => 'https://topcare.lv/blogs',
-            'lastmod' => $today,
-            'changefreq' => 'weekly',
-            'priority' => '0.7',
-        ],
-        [
-            'loc' => 'https://topcare.lv/',
-            'lastmod' => $today,
-            'changefreq' => 'weekly',
-            'priority' => '1.0',
-        ],
-        [
-            'loc' => 'https://topcare.lv/pakalpojumi',
-            'lastmod' => $today,
-            'changefreq' => 'weekly',
-            'priority' => '0.9',
-        ],
-        [
-            'loc' => 'https://topcare.lv/galerija',
-            'lastmod' => $today,
-            'changefreq' => 'weekly',
-            'priority' => '0.8',
-        ],
-        [
-            'loc' => 'https://topcare.lv/par-mums',
-            'lastmod' => $today,
-            'changefreq' => 'weekly',
-            'priority' => '0.7',
-        ],
-        [
-            'loc' => 'https://topcare.lv/pirms-pec',
-            'lastmod' => $today,
-            'changefreq' => 'weekly',
-            'priority' => '0.8',
-        ],
-        [
-            'loc' => 'https://topcare.lv/kontakti',
-            'lastmod' => $today,
-            'changefreq' => 'weekly',
-            'priority' => '0.7',
-        ],
-        [
-            'loc' => 'https://topcare.lv/privatuma-politika',
-            'lastmod' => $today,
-            'changefreq' => 'weekly',
-            'priority' => '0.3',
-        ],
-    ];
+    foreach ($blog->articles() ?? [] as $article) {
+        $urls->push([
+            'loc' => Seo::url('/blogs').'?post='.$article['slug'],
+            'lastmod' => isset($article['isoDate']) ? substr((string) $article['isoDate'], 0, 10) : null,
+            'changefreq' => 'monthly',
+            'priority' => '0.6',
+        ]);
+    }
 
     return response()
         ->view('sitemap', ['urls' => $urls])
         ->header('Content-Type', 'application/xml');
 })->name('sitemap');
 
-foreach ($pages as $path => $meta) {
-    Route::get($path, function () use ($meta) {
+foreach (config('seo.pages') as $path => $meta) {
+    Route::get($path, function (Request $request, SoroBlog $blog) use ($path, $meta) {
         $pageSlug = $meta['page_slug'] ?? null;
         $defaults = $pageSlug ? (config("site_pages.pages.{$pageSlug}.defaults") ?? []) : [];
         $page = $pageSlug && Schema::hasTable('pages')
@@ -156,8 +75,23 @@ foreach ($pages as $path => $meta) {
                 ->all()
             : [];
 
+        $seo = Seo::forPage($path, $meta);
+
+        if ($path === '/blogs' && $request->query->has('post')) {
+            $slug = $request->query('post');
+            $article = is_string($slug) ? $blog->article($slug) : false;
+
+            abort_if($article === false, 404);
+
+            // Soro unreachable: keep the list metadata, and let Soro's script
+            // set the article canonical in the browser.
+            $seo = $article === null
+                ? [...$seo, 'canonicalUrl' => null]
+                : Seo::forArticle($article);
+        }
+
         return view('welcome', [
-            ...$meta,
+            ...$seo,
             'pageSlug' => $pageSlug,
             'pageContent' => array_replace($defaults, $page?->content ?? []),
             'galleryImages' => $galleryImages,

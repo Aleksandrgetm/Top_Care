@@ -30,6 +30,7 @@ const normalizeBlogUrl = () => {
 const prepareHistoryNavigation = () => {
     normalizeBlogUrl();
     if (hasPost()) pageCanonical?.remove();
+    syncCanonical?.();
 };
 const prepareArticleNavigation = (event) => {
     const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
@@ -68,16 +69,25 @@ onMounted(async () => {
     if (disposed) return;
 
     normalizeBlogUrl();
-    // An article response deliberately has no server canonical. Soro owns it.
+    // On an article the server canonical names that article, for crawlers
+    // without JS. It stays until Soro adds its own or the visitor leaves it.
     // Keep a separate list canonical ready for returning from a deep link.
-    pageCanonical = document.querySelector('link[rel="canonical"]:not([data-soro])');
+    const serverCanonical = document.querySelector('link[rel="canonical"]:not([data-soro])');
+    let serverArticleCanonical = hasPost() ? serverCanonical : null;
+    pageCanonical = hasPost() ? null : serverCanonical;
     if (!pageCanonical) {
         pageCanonical = document.createElement('link');
         pageCanonical.rel = 'canonical';
         pageCanonical.href = new URL('/blogs', window.location.origin).href;
     }
     syncCanonical = () => {
-        if (articleNavigationPending || hasPost() || document.querySelector('link[rel="canonical"][data-soro]')) {
+        if (serverArticleCanonical && (articleNavigationPending || !hasPost() || document.querySelector('link[rel="canonical"][data-soro]'))) {
+            serverArticleCanonical.remove();
+            serverArticleCanonical = null;
+        }
+        if (serverArticleCanonical) {
+            if (pageCanonical.isConnected) pageCanonical.remove();
+        } else if (articleNavigationPending || hasPost() || document.querySelector('link[rel="canonical"][data-soro]')) {
             if (pageCanonical.isConnected) pageCanonical.remove();
         } else if (!pageCanonical.isConnected) {
             document.head.appendChild(pageCanonical);
@@ -125,7 +135,8 @@ onBeforeUnmount(() => {
         <div class="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10">
             <div v-show="!isArticle" class="blog-intro">
                 <p class="section-kicker">TOP CARE GROUP / BLOGS</p>
-                <h1 class="blog-title">Jaunumi un<br><span>noderīgi raksti</span></h1>
+                <!-- On an article Soro renders its own H1; keep one per page. -->
+                <component :is="isArticle ? 'p' : 'h1'" class="blog-title">Jaunumi un <br><span>noderīgi raksti</span></component>
                 <p class="blog-description">
                     Padomi, aktualitātes un noderīga informācija par būvniecību, renovāciju un īpašumu uzturēšanu.
                 </p>
