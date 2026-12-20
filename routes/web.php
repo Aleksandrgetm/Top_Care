@@ -2,12 +2,15 @@
 
 use App\Http\Controllers\Admin\Auth\AuthenticatedSessionController;
 use App\Http\Controllers\Admin\BeforeAfterItemController;
+use App\Http\Controllers\Admin\CalculatorController;
 use App\Http\Controllers\Admin\GalleryImageController;
 use App\Http\Controllers\Admin\PageController;
+use App\Http\Controllers\CalculatorRequestController;
 use App\Http\Controllers\ContactController;
 use App\Models\BeforeAfterItem;
 use App\Models\GalleryImage;
 use App\Models\Page;
+use App\Support\Calculator;
 use App\Support\Seo;
 use App\Support\SoroBlog;
 use Illuminate\Http\Request;
@@ -90,8 +93,14 @@ foreach (config('seo.pages') as $path => $meta) {
                 : Seo::forArticle($article);
         }
 
+        $isCalculator = $path === '/kalkulators';
+
         return view('welcome', [
             ...$seo,
+            'calculator' => $isCalculator ? [
+                'settings' => Calculator::settings(),
+                'categories' => Calculator::publicData(),
+            ] : null,
             'pageSlug' => $pageSlug,
             'pageContent' => array_replace($defaults, $page?->content ?? []),
             'galleryImages' => $galleryImages,
@@ -104,6 +113,10 @@ Route::post('/contact', [ContactController::class, 'submit'])
     ->middleware('throttle:5,1')
     ->name('contact.submit');
 
+Route::post('/kalkulators/pieprasijums', [CalculatorRequestController::class, 'submit'])
+    ->middleware('throttle:5,1')
+    ->name('calculator.request');
+
 Route::get('/dev/test-mail', [ContactController::class, 'testMail'])
     ->name('dev.test-mail');
 
@@ -111,7 +124,8 @@ Route::get('/media/{path}', function (string $path) {
     abort_unless(
         str_starts_with($path, 'pages/')
         || str_starts_with($path, 'gallery/')
-        || str_starts_with($path, 'before-after/'),
+        || str_starts_with($path, 'before-after/')
+        || str_starts_with($path, 'pricelist/'),
         404
     );
     abort_unless(Storage::disk('public')->exists($path), 404);
@@ -138,6 +152,17 @@ Route::prefix('admin')->group(function () {
         Route::post('/before-after-items', [BeforeAfterItemController::class, 'store'])->name('admin.before-after-items.store');
         Route::put('/before-after-items/{beforeAfterItem}', [BeforeAfterItemController::class, 'update'])->name('admin.before-after-items.update');
         Route::delete('/before-after-items/{beforeAfterItem}', [BeforeAfterItemController::class, 'destroy'])->name('admin.before-after-items.destroy');
+        Route::get('/calculator', [CalculatorController::class, 'index'])->name('admin.calculator.index');
+        Route::put('/calculator/settings', [CalculatorController::class, 'updateSettings'])->name('admin.calculator.settings.update');
+        Route::post('/calculator/prices/adjust', [CalculatorController::class, 'adjustPrices'])->name('admin.calculator.prices.adjust');
+        Route::post('/calculator/categories', [CalculatorController::class, 'storeCategory'])->name('admin.calculator.categories.store');
+        Route::get('/calculator/categories/{category}', [CalculatorController::class, 'editCategory'])->name('admin.calculator.categories.edit');
+        Route::put('/calculator/categories/{category}', [CalculatorController::class, 'updateCategory'])->name('admin.calculator.categories.update');
+        Route::delete('/calculator/categories/{category}', [CalculatorController::class, 'destroyCategory'])->name('admin.calculator.categories.destroy');
+        Route::post('/calculator/categories/{category}/sections', [CalculatorController::class, 'storeSection'])->name('admin.calculator.sections.store');
+        Route::delete('/calculator/sections/{section}', [CalculatorController::class, 'destroySection'])->name('admin.calculator.sections.destroy');
+        Route::post('/calculator/sections/{section}/items', [CalculatorController::class, 'storeItem'])->name('admin.calculator.items.store');
+        Route::delete('/calculator/items/{item}', [CalculatorController::class, 'destroyItem'])->name('admin.calculator.items.destroy');
         Route::post('/logout', [AuthenticatedSessionController::class, 'destroy'])->name('admin.logout');
     });
 });

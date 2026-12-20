@@ -1,0 +1,3079 @@
+{
+ "version": "2027",
+ "valid": "01.01.2027–31.12.2027",
+ "categories": [
+  {
+   "number": "01",
+   "title": "Bruģēšana un labiekārtošana",
+   "description": "No demontāžas līdz nodošanai — ar ģeotekstilu, blīvētu šķembu pamatni un kvarca smilts šuvēm.",
+   "sections": [
+    {
+     "code": "1.1",
+     "title": "Sagatavošana un demontāža",
+     "items": [
+      {
+       "code": "1.1.1",
+       "title": "Laukuma nospraušana un augstuma atzīmes",
+       "unit": "obj.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 115.0,
+       "price_note": null
+      },
+      {
+       "code": "1.1.2",
+       "title": "Esošā bruģa vai flīžu seguma demontāža",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 7.5,
+       "price_note": null
+      },
+      {
+       "code": "1.1.3",
+       "title": "Asfalta vai betona seguma demontāža",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 13.0,
+       "price_note": null
+      },
+      {
+       "code": "1.1.4",
+       "title": "Veco apmaļu un bortu demontāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 7.5,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "1.2",
+     "title": "Zemes darbi",
+     "items": [
+      {
+       "code": "1.2.1",
+       "title": "Kastes rakšana ar tehniku (līdz 40 cm)",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 9.0,
+       "price_note": null
+      },
+      {
+       "code": "1.2.2",
+       "title": "Ekskavatora darbs ar operatoru",
+       "unit": "st.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 60.0,
+       "price_note": null
+      },
+      {
+       "code": "1.2.3",
+       "title": "Grunts un būvgružu aizvešana",
+       "unit": "krava",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 190.0,
+       "price_note": null
+      },
+      {
+       "code": "1.2.4",
+       "title": "Pamata grunts planēšana un blīvēšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 4.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "1.3",
+     "title": "Pamatne",
+     "items": [
+      {
+       "code": "1.3.1",
+       "title": "Ģeotekstila ieklāšana",
+       "unit": "m²",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 2.5,
+       "price_note": null
+      },
+      {
+       "code": "1.3.2",
+       "title": "Šķembu pamatne 20–30 cm ar blīvēšanu",
+       "unit": "m²",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 23.0,
+       "price_note": null
+      },
+      {
+       "code": "1.3.3",
+       "title": "Izlīdzinošā izsiju vai smilts kārta 3–5 cm",
+       "unit": "m²",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 4.5,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "1.4",
+     "title": "Apmales un borti",
+     "items": [
+      {
+       "code": "1.4.1",
+       "title": "Trotuāra apmaļu uzstādīšana betonā",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 19.0,
+       "price_note": null
+      },
+      {
+       "code": "1.4.2",
+       "title": "Trotuāra apmaļu uzstādīšana betonā",
+       "unit": "m",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 25.0,
+       "price_note": null
+      },
+      {
+       "code": "1.4.3",
+       "title": "Ceļa (lielo) bortu uzstādīšana betonā",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 22.0,
+       "price_note": null
+      },
+      {
+       "code": "1.4.4",
+       "title": "Ceļa (lielo) bortu uzstādīšana betonā",
+       "unit": "m",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 34.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "1.5",
+     "title": "Seguma ieklāšana",
+     "items": [
+      {
+       "code": "1.5.1",
+       "title": "Bruģa ieklāšana, taisni raksti",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 20.0,
+       "price_note": null
+      },
+      {
+       "code": "1.5.2",
+       "title": "Bruģa ieklāšana ar rakstu vai liektām līnijām",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 26.0,
+       "price_note": null
+      },
+      {
+       "code": "1.5.3",
+       "title": "Bruģa ieklāšana braucamajā daļā (8 cm)",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 24.0,
+       "price_note": null
+      },
+      {
+       "code": "1.5.4",
+       "title": "Bruģa griešana",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 6.0,
+       "price_note": null
+      },
+      {
+       "code": "1.5.5",
+       "title": "Betona flīžu 30×30 / 50×50 ieklāšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 23.0,
+       "price_note": null
+      },
+      {
+       "code": "1.5.6",
+       "title": "Zāliena režģu ieklāšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 18.0,
+       "price_note": null
+      },
+      {
+       "code": "1.5.7",
+       "title": "Pandusu un nobrauktuvju izbūve bruģī",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 115.0,
+       "price_note": null
+      },
+      {
+       "code": "1.5.8",
+       "title": "Lietus ūdens teknes vai uztvērēja izbūve",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 44.0,
+       "price_note": null
+      },
+      {
+       "code": "1.5.9",
+       "title": "Granīta šķembu seguma ieklāšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 15.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "1.6",
+     "title": "Pakāpieni un atbalsta sienas",
+     "items": [
+      {
+       "code": "1.6.1",
+       "title": "Pakāpienu izbūve no bruģa vai blokiem",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 60.0,
+       "price_note": null
+      },
+      {
+       "code": "1.6.2",
+       "title": "Atbalsta sienas mūrēšana no betona blokiem",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 65.0,
+       "price_note": null
+      },
+      {
+       "code": "1.6.3",
+       "title": "Dekoratīvo palisāžu uzstādīšana",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 25.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "1.7",
+     "title": "Nobeigums",
+     "items": [
+      {
+       "code": "1.7.1",
+       "title": "Šuvju aizpildīšana ar kvarca smilti",
+       "unit": "m²",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 3.0,
+       "price_note": null
+      },
+      {
+       "code": "1.7.2",
+       "title": "Seguma vibroblīvēšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 2.0,
+       "price_note": null
+      },
+      {
+       "code": "1.7.3",
+       "title": "Teritorijas sakopšana un nodošana ar aktu",
+       "unit": "obj.",
+       "materials": null,
+       "price_type": "included",
+       "price": null,
+       "price_note": "iekļauts"
+      }
+     ]
+    },
+    {
+     "code": "1.8",
+     "title": "Atslēgas galā",
+     "items": [
+      {
+       "code": "1.8.1",
+       "title": "Bruģēšana atslēgas galā (pamatne, bruģis, šuves)",
+       "unit": "m²",
+       "materials": "ar",
+       "price_type": "from",
+       "price": 65.0,
+       "price_note": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "02",
+   "title": "Betona darbi",
+   "description": "Ieejas zonas, laukumi, terases pamatnes un pakāpieni.",
+   "sections": [
+    {
+     "code": "2.1",
+     "title": "Sagatavošana",
+     "items": [
+      {
+       "code": "2.1.1",
+       "title": "Grunts izrakšana un pamatnes blīvēšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 11.0,
+       "price_note": null
+      },
+      {
+       "code": "2.1.2",
+       "title": "Veidņu izbūve un demontāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 15.0,
+       "price_note": null
+      },
+      {
+       "code": "2.1.3",
+       "title": "Armēšana ar sietu vai stiegrām",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 9.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "2.2",
+     "title": "Betonēšana",
+     "items": [
+      {
+       "code": "2.2.1",
+       "title": "Betona iestrāde un vibrēšana",
+       "unit": "m³",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 90.0,
+       "price_note": null
+      },
+      {
+       "code": "2.2.2",
+       "title": "Betons ar piegādi",
+       "unit": "m³",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 190.0,
+       "price_note": null
+      },
+      {
+       "code": "2.2.3",
+       "title": "Betona plāksne līdz 15 cm ar armējumu",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 28.0,
+       "price_note": null
+      },
+      {
+       "code": "2.2.4",
+       "title": "Stabveida pamati terasēm un nojumēm",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 55.0,
+       "price_note": null
+      },
+      {
+       "code": "2.2.5",
+       "title": "Virsmas nolīdzināšana un gludināšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 7.5,
+       "price_note": null
+      },
+      {
+       "code": "2.2.6",
+       "title": "Ieejas zonas betonēšana komplektā",
+       "unit": "ieeja",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 310.0,
+       "price_note": null
+      },
+      {
+       "code": "2.2.7",
+       "title": "Betona pakāpienu izbūve",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 75.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "2.3",
+     "title": "Nobeigums",
+     "items": [
+      {
+       "code": "2.3.1",
+       "title": "Deformācijas šuvju griešana un aizpildīšana",
+       "unit": "m",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 10.0,
+       "price_note": null
+      },
+      {
+       "code": "2.3.2",
+       "title": "Betona virsmas impregnēšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 5.0,
+       "price_note": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "03",
+   "title": "Žogi, vārti un terases",
+   "description": "Privātmājām, uzņēmumiem un daudzdzīvokļu māju teritorijām.",
+   "sections": [
+    {
+     "code": "3.1",
+     "title": "Sagatavošana",
+     "items": [
+      {
+       "code": "3.1.1",
+       "title": "Vecā žoga demontāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 9.0,
+       "price_note": null
+      },
+      {
+       "code": "3.1.2",
+       "title": "Žoga trases nospraušana",
+       "unit": "obj.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 60.0,
+       "price_note": null
+      },
+      {
+       "code": "3.1.3",
+       "title": "Stabu bedru urbšana",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 14.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "3.2",
+     "title": "Žoga montāža",
+     "items": [
+      {
+       "code": "3.2.1",
+       "title": "Žoga stabu uzstādīšana un betonēšana",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 35.0,
+       "price_note": null
+      },
+      {
+       "code": "3.2.2",
+       "title": "Sieta žoga montāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 14.0,
+       "price_note": null
+      },
+      {
+       "code": "3.2.3",
+       "title": "3D paneļu žoga montāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 22.0,
+       "price_note": null
+      },
+      {
+       "code": "3.2.4",
+       "title": "Metāla profila vai skārda žoga montāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 26.0,
+       "price_note": null
+      },
+      {
+       "code": "3.2.5",
+       "title": "Koka dēļu žoga montāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 30.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "3.3",
+     "title": "Vārti",
+     "items": [
+      {
+       "code": "3.3.1",
+       "title": "Vārtiņu montāža",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 110.0,
+       "price_note": null
+      },
+      {
+       "code": "3.3.2",
+       "title": "Divviru vārtu montāža",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 220.0,
+       "price_note": null
+      },
+      {
+       "code": "3.3.3",
+       "title": "Bīdāmo vārtu montāža (bez automātikas)",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 450.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "3.4",
+     "title": "Terases",
+     "items": [
+      {
+       "code": "3.4.1",
+       "title": "Koka vai kompozīta terases izbūve uz lagām",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 45.0,
+       "price_note": null
+      },
+      {
+       "code": "3.4.2",
+       "title": "Terases margu montāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 40.0,
+       "price_note": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "04",
+   "title": "Ūdensvada un kanalizācijas tīkli",
+   "description": "Ārējie tīkli pa teritoriju līdz sarkanajai līnijai un pa grunti pirms grīdas betonēšanas.",
+   "sections": [
+    {
+     "code": "4.1",
+     "title": "Zemes darbi",
+     "items": [
+      {
+       "code": "4.1.1",
+       "title": "Trases nospraušana",
+       "unit": "obj.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 115.0,
+       "price_note": null
+      },
+      {
+       "code": "4.1.2",
+       "title": "Tranšejas rakšana ar tehniku (līdz 1,8 m)",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 21.0,
+       "price_note": null
+      },
+      {
+       "code": "4.1.3",
+       "title": "Smilts pamatne caurulēm",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 9.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "4.2",
+     "title": "Cauruļvadi",
+     "items": [
+      {
+       "code": "4.2.1",
+       "title": "Kanalizācijas caurules ieklāšana Ø110–160",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 25.0,
+       "price_note": null
+      },
+      {
+       "code": "4.2.2",
+       "title": "Ūdensvada PE caurules ieklāšana Ø32–63",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 19.0,
+       "price_note": null
+      },
+      {
+       "code": "4.2.3",
+       "title": "Kanalizācijas skatakas uzstādīšana",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 310.0,
+       "price_note": null
+      },
+      {
+       "code": "4.2.4",
+       "title": "Pievienojums esošajam tīklam",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 200.0,
+       "price_note": null
+      },
+      {
+       "code": "4.2.5",
+       "title": "Ievads ēkā caur pamatiem",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 135.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "4.3",
+     "title": "Lietus ūdens un drenāža",
+     "items": [
+      {
+       "code": "4.3.1",
+       "title": "Lietus ūdens gūlijas uzstādīšana",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 120.0,
+       "price_note": null
+      },
+      {
+       "code": "4.3.2",
+       "title": "Drenāžas akas uzstādīšana",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 160.0,
+       "price_note": null
+      },
+      {
+       "code": "4.3.3",
+       "title": "Septiķa vai attīrīšanas iekārtas uzstādīšana",
+       "unit": "obj.",
+       "materials": null,
+       "price_type": "on_request",
+       "price": null,
+       "price_note": "pēc tāmes"
+      }
+     ]
+    },
+    {
+     "code": "4.4",
+     "title": "Pārbaude un aizbēršana",
+     "items": [
+      {
+       "code": "4.4.1",
+       "title": "Hidrauliskā pārbaude un akts",
+       "unit": "obj.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 170.0,
+       "price_note": null
+      },
+      {
+       "code": "4.4.2",
+       "title": "Tranšejas aizbēršana un blīvēšana kārtām",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 12.0,
+       "price_note": null
+      },
+      {
+       "code": "4.4.3",
+       "title": "Seguma atjaunošana pēc rakšanas",
+       "unit": "m²",
+       "materials": null,
+       "price_type": "on_request",
+       "price": null,
+       "price_note": "skat. 1."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "05",
+   "title": "Hidroizolācija",
+   "description": "Balkoni, terases, pagrabi un pamati.",
+   "sections": [
+    {
+     "code": "5.1",
+     "title": "Balkoni un terases",
+     "items": [
+      {
+       "code": "5.1.1",
+       "title": "Esošā seguma un flīžu demontāža",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 13.0,
+       "price_note": null
+      },
+      {
+       "code": "5.1.2",
+       "title": "Pamatnes remonts un klons ar kritumu",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 23.0,
+       "price_note": null
+      },
+      {
+       "code": "5.1.3",
+       "title": "Hidroizolācijas lentas stūros un pieslēgumos",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 7.5,
+       "price_note": null
+      },
+      {
+       "code": "5.1.4",
+       "title": "Šķidrā hidroizolācija, 2 kārtas",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 18.0,
+       "price_note": null
+      },
+      {
+       "code": "5.1.5",
+       "title": "Salizturīgu flīžu ieklāšana un šuvošana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 52.0,
+       "price_note": null
+      },
+      {
+       "code": "5.1.6",
+       "title": "Nolāseņu skārda montāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 18.0,
+       "price_note": null
+      },
+      {
+       "code": "5.1.7",
+       "title": "Margu stiprinājumu hermetizācija",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 19.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "5.2",
+     "title": "Pamati un pagrabi",
+     "items": [
+      {
+       "code": "5.2.1",
+       "title": "Pamatu atrakšana ar tehniku",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 31.0,
+       "price_note": null
+      },
+      {
+       "code": "5.2.2",
+       "title": "Pamatu notīrīšana un izlīdzināšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 7.5,
+       "price_note": null
+      },
+      {
+       "code": "5.2.3",
+       "title": "Bitumena hidroizolācija, 2 kārtas",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 20.0,
+       "price_note": null
+      },
+      {
+       "code": "5.2.4",
+       "title": "Profilētās aizsargmembrānas montāža",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 10.0,
+       "price_note": null
+      },
+      {
+       "code": "5.2.5",
+       "title": "Drenāžas caurules ieklāšana šķembu apbērumā",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 35.0,
+       "price_note": null
+      },
+      {
+       "code": "5.2.6",
+       "title": "Aizbēršana un blīvēšana",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 15.0,
+       "price_note": null
+      },
+      {
+       "code": "5.2.7",
+       "title": "Betona apmales izbūve gar ēku",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 44.0,
+       "price_note": null
+      },
+      {
+       "code": "5.2.8",
+       "title": "Pagraba sienu hidroizolācija no iekšpuses",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 24.0,
+       "price_note": null
+      },
+      {
+       "code": "5.2.9",
+       "title": "Pagraba grīdas hidroizolācija",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 20.0,
+       "price_note": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "06",
+   "title": "Fasādes atjaunošana",
+   "description": "Mazgāšana, remonts, siltināšana un apdare — no sastatnēm, pacēlāja vai ar alpīnistiem.",
+   "sections": [
+    {
+     "code": "6.1",
+     "title": "Sagatavošana",
+     "items": [
+      {
+       "code": "6.1.1",
+       "title": "Sastatņu montāža un demontāža",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 5.0,
+       "price_note": null
+      },
+      {
+       "code": "6.1.2",
+       "title": "Aizsargtīkla uzstādīšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 1.5,
+       "price_note": null
+      },
+      {
+       "code": "6.1.3",
+       "title": "Autopacēlāja noma ar operatoru",
+       "unit": "diena",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 230.0,
+       "price_note": null
+      },
+      {
+       "code": "6.1.4",
+       "title": "Logu, palodžu un ieeju aizsardzība ar plēvi",
+       "unit": "m²",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 2.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "6.2",
+     "title": "Tīrīšana",
+     "items": [
+      {
+       "code": "6.2.1",
+       "title": "Fasādes mazgāšana ar augstspiediena iekārtu",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 4.0,
+       "price_note": null
+      },
+      {
+       "code": "6.2.2",
+       "title": "Pretsēnīšu un biocīda apstrāde",
+       "unit": "m²",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 2.5,
+       "price_note": null
+      },
+      {
+       "code": "6.2.3",
+       "title": "Atslāņojušās krāsas un apmetuma notīrīšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 7.5,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "6.3",
+     "title": "Remonts",
+     "items": [
+      {
+       "code": "6.3.1",
+       "title": "Plaisu atvēršana un remonts ar armējošo sietu",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 15.0,
+       "price_note": null
+      },
+      {
+       "code": "6.3.2",
+       "title": "Apmetuma atjaunošana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 31.0,
+       "price_note": null
+      },
+      {
+       "code": "6.3.3",
+       "title": "Cokola remonts",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 28.0,
+       "price_note": null
+      },
+      {
+       "code": "6.3.4",
+       "title": "Skārda palodžu nomaiņa",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 28.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "6.4",
+     "title": "Siltināšana",
+     "items": [
+      {
+       "code": "6.4.1",
+       "title": "Siltumizolācijas līmēšana un dībeļošana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 20.0,
+       "price_note": null
+      },
+      {
+       "code": "6.4.2",
+       "title": "Cokola siltināšana ar XPS plāksnēm",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 24.0,
+       "price_note": null
+      },
+      {
+       "code": "6.4.3",
+       "title": "Armējošā slāņa izveide ar sietu",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 16.0,
+       "price_note": null
+      },
+      {
+       "code": "6.4.4",
+       "title": "Aiļu un stūru profilu montāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 7.5,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "6.5",
+     "title": "Apdare",
+     "items": [
+      {
+       "code": "6.5.1",
+       "title": "Fasādes gruntēšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 2.5,
+       "price_note": null
+      },
+      {
+       "code": "6.5.2",
+       "title": "Fasādes krāsošana, 2 kārtas",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 13.0,
+       "price_note": null
+      },
+      {
+       "code": "6.5.3",
+       "title": "Cokola krāsošana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 15.0,
+       "price_note": null
+      },
+      {
+       "code": "6.5.4",
+       "title": "Dekoratīvā apmetuma uzklāšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 23.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "6.6",
+     "title": "Apšuvums",
+     "items": [
+      {
+       "code": "6.6.1",
+       "title": "Karkasa izbūve fasādes apšuvumam",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 14.0,
+       "price_note": null
+      },
+      {
+       "code": "6.6.2",
+       "title": "Profilētā metāla apšuvuma montāža",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 22.0,
+       "price_note": null
+      },
+      {
+       "code": "6.6.3",
+       "title": "Skārda apmaļu un stūru montāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 12.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "6.7",
+     "title": "Starpbloku šuves",
+     "items": [
+      {
+       "code": "6.7.1",
+       "title": "Vecā hermētiķa izņemšana",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 5.0,
+       "price_note": null
+      },
+      {
+       "code": "6.7.2",
+       "title": "Šuvju hermetizācija (aukla + hermētiķis)",
+       "unit": "m",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 18.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "6.8",
+     "title": "Nobeigums",
+     "items": [
+      {
+       "code": "6.8.1",
+       "title": "Būvgružu izvešana un teritorijas sakopšana",
+       "unit": "obj.",
+       "materials": null,
+       "price_type": "included",
+       "price": null,
+       "price_note": "iekļauts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "07",
+   "title": "Jumti un noteksistēmas",
+   "description": "Daudzdzīvokļu un privātmāju jumti: tīrīšana, remonts, seguma nomaiņa, notekas.",
+   "sections": [
+    {
+     "code": "7.1",
+     "title": "Apsekošana un sagatavošana",
+     "items": [
+      {
+       "code": "7.1.1",
+       "title": "Jumta apsekošana ar foto atskaiti",
+       "unit": "obj.",
+       "materials": null,
+       "price_type": "included",
+       "price": null,
+       "price_note": "iekļauts"
+      },
+      {
+       "code": "7.1.2",
+       "title": "Drošības nožogojums zem darba zonas",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 4.0,
+       "price_note": null
+      },
+      {
+       "code": "7.1.3",
+       "title": "Autopacēlāja noma ar operatoru",
+       "unit": "diena",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 230.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "7.2",
+     "title": "Tīrīšana",
+     "items": [
+      {
+       "code": "7.2.1",
+       "title": "Jumta attīrīšana no gružiem un sūnām",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 2.5,
+       "price_note": null
+      },
+      {
+       "code": "7.2.2",
+       "title": "Jumta mazgāšana ar augstspiediena iekārtu",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 4.0,
+       "price_note": null
+      },
+      {
+       "code": "7.2.3",
+       "title": "Notekteku un piltuvju tīrīšana",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 5.0,
+       "price_note": null
+      },
+      {
+       "code": "7.2.4",
+       "title": "Sniega un lāsteku notīrīšana",
+       "unit": "st.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 55.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "7.3",
+     "title": "Noteksistēma",
+     "items": [
+      {
+       "code": "7.3.1",
+       "title": "Vecās noteksistēmas demontāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 7.5,
+       "price_note": null
+      },
+      {
+       "code": "7.3.2",
+       "title": "Jaunu teknu un notekcauruļu montāža (150 mm)",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 28.0,
+       "price_note": null
+      },
+      {
+       "code": "7.3.3",
+       "title": "Stāvvadu stiprinājumu nomaiņa",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 19.0,
+       "price_note": null
+      },
+      {
+       "code": "7.3.4",
+       "title": "Lāseņu montāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 15.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "7.4",
+     "title": "Jumta seguma remonts",
+     "items": [
+      {
+       "code": "7.4.1",
+       "title": "Ruļļu materiāla lokāls remonts",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 23.0,
+       "price_note": null
+      },
+      {
+       "code": "7.4.2",
+       "title": "Kausējamā ruļļu hidroizolācija, 2 kārtas",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 30.0,
+       "price_note": null
+      },
+      {
+       "code": "7.4.3",
+       "title": "Skārda jumta gruntēšana un krāsošana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 11.0,
+       "price_note": null
+      },
+      {
+       "code": "7.4.4",
+       "title": "Parapetu skārda nosegumu montāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 25.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "7.5",
+     "title": "Jumta seguma nomaiņa",
+     "items": [
+      {
+       "code": "7.5.1",
+       "title": "Vecā jumta seguma demontāža",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 6.0,
+       "price_note": null
+      },
+      {
+       "code": "7.5.2",
+       "title": "Difūzās membrānas ieklāšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 3.5,
+       "price_note": null
+      },
+      {
+       "code": "7.5.3",
+       "title": "Latojuma un pretlatojuma montāža",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 8.0,
+       "price_note": null
+      },
+      {
+       "code": "7.5.4",
+       "title": "Skārda vai profilētās loksnes seguma montāža",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 20.0,
+       "price_note": null
+      },
+      {
+       "code": "7.5.5",
+       "title": "Sniega barjeru montāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 18.0,
+       "price_note": null
+      },
+      {
+       "code": "7.5.6",
+       "title": "Bēniņu pārseguma siltināšana ar vati",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 9.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "7.6",
+     "title": "Jumta elementi",
+     "items": [
+      {
+       "code": "7.6.1",
+       "title": "Mazo cauruļu jumtiņu izgatavošana un montāža",
+       "unit": "gab.",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 65.0,
+       "price_note": null
+      },
+      {
+       "code": "7.6.2",
+       "title": "Lielo ventilācijas jumtiņu izgatavošana un montāža",
+       "unit": "gab.",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 250.0,
+       "price_note": null
+      },
+      {
+       "code": "7.6.3",
+       "title": "Skursteņu un šahtu skārda apdare",
+       "unit": "gab.",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 150.0,
+       "price_note": null
+      },
+      {
+       "code": "7.6.4",
+       "title": "Bēniņu lūkas hermetizācija un siltināšana",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 100.0,
+       "price_note": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "08",
+   "title": "Darbi augstumā — alpīnisms",
+   "description": "Darbi grūti pieejamās vietās bez sastatnēm un pacēlāja.",
+   "sections": [
+    {
+     "code": null,
+     "title": null,
+     "items": [
+      {
+       "code": "8.1",
+       "title": "Industriālā alpīnista darbs",
+       "unit": "st.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 55.0,
+       "price_note": null
+      },
+      {
+       "code": "8.2",
+       "title": "Minimālais izsaukums (4 st.)",
+       "unit": "izsauk.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 220.0,
+       "price_note": null
+      },
+      {
+       "code": "8.3",
+       "title": "Logu un stiklojuma mazgāšana augstumā",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 4.0,
+       "price_note": null
+      },
+      {
+       "code": "8.4",
+       "title": "Fasādes apsekošana un bīstamo daļu noņemšana",
+       "unit": "st.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 55.0,
+       "price_note": null
+      },
+      {
+       "code": "8.5",
+       "title": "Putnu atbaidīšanas sistēmu montāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 15.0,
+       "price_note": null
+      },
+      {
+       "code": "8.6",
+       "title": "Reklāmu un sietu montāža vai demontāža",
+       "unit": "obj.",
+       "materials": null,
+       "price_type": "on_request",
+       "price": null,
+       "price_note": "pēc tāmes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "09",
+   "title": "Vannas istabas renovācija",
+   "description": "Flīzes un santehniku parasti nodrošina pasūtītājs, palīgmateriālus — Top Care.",
+   "sections": [
+    {
+     "code": "9.1",
+     "title": "Sagatavošana un demontāža",
+     "items": [
+      {
+       "code": "9.1.1",
+       "title": "Koplietošanas telpu un grīdu aizsardzība",
+       "unit": "obj.",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 75.0,
+       "price_note": null
+      },
+      {
+       "code": "9.1.2",
+       "title": "Santehnikas demontāža (pods, izlietne, vanna/duša)",
+       "unit": "kompl.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 150.0,
+       "price_note": null
+      },
+      {
+       "code": "9.1.3",
+       "title": "Sienu un grīdas flīžu demontāža",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 11.0,
+       "price_note": null
+      },
+      {
+       "code": "9.1.4",
+       "title": "Grīdas klona demontāža",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 18.0,
+       "price_note": null
+      },
+      {
+       "code": "9.1.5",
+       "title": "Veco cauruļvadu demontāža",
+       "unit": "kompl.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 115.0,
+       "price_note": null
+      },
+      {
+       "code": "9.1.6",
+       "title": "Būvgružu iznešana un utilizācija",
+       "unit": "m³",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 75.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "9.2",
+     "title": "Ūdensvads un kanalizācija",
+     "items": [
+      {
+       "code": "9.2.1",
+       "title": "Stāvvada posma nomaiņa (1 stāvs)",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 230.0,
+       "price_note": null
+      },
+      {
+       "code": "9.2.2",
+       "title": "Ūdensvada izvadu izbūve (aukstais + karstais)",
+       "unit": "punkts",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 80.0,
+       "price_note": null
+      },
+      {
+       "code": "9.2.3",
+       "title": "Kanalizācijas izvadu izbūve",
+       "unit": "punkts",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 65.0,
+       "price_note": null
+      },
+      {
+       "code": "9.2.4",
+       "title": "Ūdens skaitītāju mezgla izbūve",
+       "unit": "kompl.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 115.0,
+       "price_note": null
+      },
+      {
+       "code": "9.2.5",
+       "title": "Spiediena pārbaude",
+       "unit": "obj.",
+       "materials": null,
+       "price_type": "included",
+       "price": null,
+       "price_note": "iekļauts"
+      }
+     ]
+    },
+    {
+     "code": "9.3",
+     "title": "Elektroinstalācija",
+     "items": [
+      {
+       "code": "9.3.1",
+       "title": "Rozetes vai slēdža punkta izbūve",
+       "unit": "punkts",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 44.0,
+       "price_note": null
+      },
+      {
+       "code": "9.3.2",
+       "title": "Gaismekļa pieslēgums",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 31.0,
+       "price_note": null
+      },
+      {
+       "code": "9.3.3",
+       "title": "Ventilatora uzstādīšana un pieslēgums",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 70.0,
+       "price_note": null
+      },
+      {
+       "code": "9.3.4",
+       "title": "Elektriskās apsildāmās grīdas ieklāšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 28.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "9.4",
+     "title": "Sienas un grīda",
+     "items": [
+      {
+       "code": "9.4.1",
+       "title": "Sienu un grīdas gruntēšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 2.0,
+       "price_note": null
+      },
+      {
+       "code": "9.4.2",
+       "title": "Sienu apmešana vai izlīdzināšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 20.0,
+       "price_note": null
+      },
+      {
+       "code": "9.4.3",
+       "title": "Mitrumizturīgā ģipškartona apšuvums",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 33.0,
+       "price_note": null
+      },
+      {
+       "code": "9.4.4",
+       "title": "Komunikāciju kārbas izbūve ar revīzijas lūku",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 150.0,
+       "price_note": null
+      },
+      {
+       "code": "9.4.5",
+       "title": "Grīdas klons ar kritumu uz trapu",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 28.0,
+       "price_note": null
+      },
+      {
+       "code": "9.4.6",
+       "title": "Grīdas izlīdzināšana ar pašizlīdzinošo maisījumu",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 15.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "9.5",
+     "title": "Hidroizolācija",
+     "items": [
+      {
+       "code": "9.5.1",
+       "title": "Hidroizolācijas lentas un manžetes",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 7.5,
+       "price_note": null
+      },
+      {
+       "code": "9.5.2",
+       "title": "Grīdas hidroizolācija, 2 kārtas",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 15.0,
+       "price_note": null
+      },
+      {
+       "code": "9.5.3",
+       "title": "Sienu hidroizolācija dušas zonā, 2 kārtas",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 15.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "9.6",
+     "title": "Flīzēšana",
+     "items": [
+      {
+       "code": "9.6.1",
+       "title": "Sienu flīzēšana (līdz 60×60)",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 50.0,
+       "price_note": null
+      },
+      {
+       "code": "9.6.2",
+       "title": "Grīdas flīzēšana (līdz 60×60)",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 48.0,
+       "price_note": null
+      },
+      {
+       "code": "9.6.3",
+       "title": "Lielformāta flīžu ieklāšana (no 60×120)",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 68.0,
+       "price_note": null
+      },
+      {
+       "code": "9.6.4",
+       "title": "Mozaīkas ieklāšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 70.0,
+       "price_note": null
+      },
+      {
+       "code": "9.6.5",
+       "title": "Ārējo stūru apdare (45° griezums vai profils)",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 22.0,
+       "price_note": null
+      },
+      {
+       "code": "9.6.6",
+       "title": "Nišas vai plaukta izbūve flīzēs",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 140.0,
+       "price_note": null
+      },
+      {
+       "code": "9.6.7",
+       "title": "Šuvošana ar cementa šuvotāju",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 8.0,
+       "price_note": null
+      },
+      {
+       "code": "9.6.8",
+       "title": "Šuvošana ar epoksīda šuvotāju",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 19.0,
+       "price_note": null
+      },
+      {
+       "code": "9.6.9",
+       "title": "Silikona šuves",
+       "unit": "m",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 5.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "9.7",
+     "title": "Griesti",
+     "items": [
+      {
+       "code": "9.7.1",
+       "title": "Mitrumizturīgi ģipškartona griesti uz karkasa",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 38.0,
+       "price_note": null
+      },
+      {
+       "code": "9.7.2",
+       "title": "Griestu špaktelēšana un krāsošana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 18.0,
+       "price_note": null
+      },
+      {
+       "code": "9.7.3",
+       "title": "Iebūvējamo gaismekļu montāža",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 23.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "9.8",
+     "title": "Santehnikas montāža",
+     "items": [
+      {
+       "code": "9.8.1",
+       "title": "Iebūvējamā rāmja (instalācijas) montāža",
+       "unit": "kompl.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 175.0,
+       "price_note": null
+      },
+      {
+       "code": "9.8.2",
+       "title": "Piekaramā vai grīdas poda montāža",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 90.0,
+       "price_note": null
+      },
+      {
+       "code": "9.8.3",
+       "title": "Izlietnes ar skapīti montāža un pieslēgšana",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 90.0,
+       "price_note": null
+      },
+      {
+       "code": "9.8.4",
+       "title": "Vannas uzstādīšana ar sifonu un ekrānu",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 230.0,
+       "price_note": null
+      },
+      {
+       "code": "9.8.5",
+       "title": "Dušas trapa vai līnijteknes montāža",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 140.0,
+       "price_note": null
+      },
+      {
+       "code": "9.8.6",
+       "title": "Dušas stikla sienas vai kabīnes montāža",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 150.0,
+       "price_note": null
+      },
+      {
+       "code": "9.8.7",
+       "title": "Iebūvējamās dušas sistēmas montāža",
+       "unit": "kompl.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 200.0,
+       "price_note": null
+      },
+      {
+       "code": "9.8.8",
+       "title": "Jaucējkrāna montāža",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 44.0,
+       "price_note": null
+      },
+      {
+       "code": "9.8.9",
+       "title": "Dvieļu žāvētāja montāža un pieslēgums",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 90.0,
+       "price_note": null
+      },
+      {
+       "code": "9.8.10",
+       "title": "Veļas mašīnas pieslēgums",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 55.0,
+       "price_note": null
+      },
+      {
+       "code": "9.8.11",
+       "title": "Spoguļa, plauktu un aksesuāru montāža",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 19.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "9.9",
+     "title": "Pabeigšana un nodošana",
+     "items": [
+      {
+       "code": "9.9.1",
+       "title": "Durvju bloka nomaiņa",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 150.0,
+       "price_note": null
+      },
+      {
+       "code": "9.9.2",
+       "title": "Galīgā uzkopšana",
+       "unit": "obj.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 75.0,
+       "price_note": null
+      },
+      {
+       "code": "9.9.3",
+       "title": "Funkciju pārbaude un nodošana ar aktu",
+       "unit": "obj.",
+       "materials": null,
+       "price_type": "included",
+       "price": null,
+       "price_note": "iekļauts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "10",
+   "title": "Dzīvokļu un telpu remonts",
+   "description": "Dzīvokļi, biroji, koplietošanas telpas. GK — ģipškartons; 1+1 — viena plāksne katrā sienas pusē.",
+   "sections": [
+    {
+     "code": "10.1",
+     "title": "Demontāža",
+     "items": [
+      {
+       "code": "10.1.1",
+       "title": "Tapešu un vecās krāsas noņemšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 4.0,
+       "price_note": null
+      },
+      {
+       "code": "10.1.2",
+       "title": "Grīdas seguma demontāža",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 5.0,
+       "price_note": null
+      },
+      {
+       "code": "10.1.3",
+       "title": "Starpsienu demontāža",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 19.0,
+       "price_note": null
+      },
+      {
+       "code": "10.1.4",
+       "title": "Būvgružu iznešana un utilizācija",
+       "unit": "m³",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 75.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "10.2",
+     "title": "Inženierkomunikācijas",
+     "items": [
+      {
+       "code": "10.2.1",
+       "title": "Elektroinstalācijas punkts (rozete, slēdzis)",
+       "unit": "punkts",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 44.0,
+       "price_note": null
+      },
+      {
+       "code": "10.2.2",
+       "title": "Kabeļu ievilkšana rievās vai kanālos",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 6.0,
+       "price_note": null
+      },
+      {
+       "code": "10.2.3",
+       "title": "Sadales skapja montāža",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 180.0,
+       "price_note": null
+      },
+      {
+       "code": "10.2.4",
+       "title": "Ūdens un kanalizācijas izvadi virtuvei",
+       "unit": "punkts",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 75.0,
+       "price_note": null
+      },
+      {
+       "code": "10.2.5",
+       "title": "Radiatora nomaiņa",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 140.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "10.3",
+     "title": "Ģipškartona starpsienas",
+     "items": [
+      {
+       "code": "10.3.1",
+       "title": "Starpsiena CW50, 1+1 GK, bez izolācijas",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 30.0,
+       "price_note": null
+      },
+      {
+       "code": "10.3.2",
+       "title": "Starpsiena CW50, 1+1 GK, ar skaņas izolāciju",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 34.0,
+       "price_note": null
+      },
+      {
+       "code": "10.3.3",
+       "title": "Starpsiena CW75, 1+1 GK, ar skaņas izolāciju",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 36.0,
+       "price_note": null
+      },
+      {
+       "code": "10.3.4",
+       "title": "Starpsiena CW75, 2+2 GK, ar skaņas izolāciju",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 46.0,
+       "price_note": null
+      },
+      {
+       "code": "10.3.5",
+       "title": "Starpsiena CW100, 2+2 GK, ar skaņas izolāciju",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 50.0,
+       "price_note": null
+      },
+      {
+       "code": "10.3.6",
+       "title": "Mitrumizturīga starpsiena (H2), ar izolāciju",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 38.0,
+       "price_note": null
+      },
+      {
+       "code": "10.3.7",
+       "title": "Ugunsdroša starpsiena (DF), 2+2 GK",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 52.0,
+       "price_note": null
+      },
+      {
+       "code": "10.3.8",
+       "title": "Radiusa (liektā) ģipškartona siena",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 65.0,
+       "price_note": null
+      },
+      {
+       "code": "10.3.9",
+       "title": "Durvju ailas izbūve GK sienā",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 55.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "10.4",
+     "title": "Ģipškartona apšuvumi un konstrukcijas",
+     "items": [
+      {
+       "code": "10.4.1",
+       "title": "Sienas apšuvums uz CD karkasa, 1 GK",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 26.0,
+       "price_note": null
+      },
+      {
+       "code": "10.4.2",
+       "title": "Sienas apšuvums uz karkasa ar siltumizolāciju",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 30.0,
+       "price_note": null
+      },
+      {
+       "code": "10.4.3",
+       "title": "Sienas apšuvums, GK līmējot uz sienas",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 18.0,
+       "price_note": null
+      },
+      {
+       "code": "10.4.4",
+       "title": "Komunikāciju kārba vai šahta no GK",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 32.0,
+       "price_note": null
+      },
+      {
+       "code": "10.4.5",
+       "title": "Nišas vai plaukta izbūve GK sienā",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 85.0,
+       "price_note": null
+      },
+      {
+       "code": "10.4.6",
+       "title": "GK šuvju armēšana un špaktelēšana (Q2)",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 9.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "10.5",
+     "title": "Sienu apdare",
+     "items": [
+      {
+       "code": "10.5.1",
+       "title": "Sienu apmešana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 20.0,
+       "price_note": null
+      },
+      {
+       "code": "10.5.2",
+       "title": "Gruntēšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 2.0,
+       "price_note": null
+      },
+      {
+       "code": "10.5.3",
+       "title": "Špaktelēšana 2 kārtās un slīpēšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 13.0,
+       "price_note": null
+      },
+      {
+       "code": "10.5.4",
+       "title": "Krāsošana 2 kārtās",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 7.5,
+       "price_note": null
+      },
+      {
+       "code": "10.5.5",
+       "title": "Tapešu līmēšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 10.0,
+       "price_note": null
+      },
+      {
+       "code": "10.5.6",
+       "title": "Dekoratīvais apmetums iekštelpās",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 28.0,
+       "price_note": null
+      },
+      {
+       "code": "10.5.7",
+       "title": "Virtuves sienas (fartuka) flīzēšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 52.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "10.6",
+     "title": "Griesti",
+     "items": [
+      {
+       "code": "10.6.1",
+       "title": "Ģipškartona griesti uz karkasa",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 35.0,
+       "price_note": null
+      },
+      {
+       "code": "10.6.2",
+       "title": "Divlīmeņu griesti vai kārba apgaismojumam",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 45.0,
+       "price_note": null
+      },
+      {
+       "code": "10.6.3",
+       "title": "Kasešu piekaramie griesti",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 18.0,
+       "price_note": null
+      },
+      {
+       "code": "10.6.4",
+       "title": "Griestu špaktelēšana un krāsošana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 18.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "10.7",
+     "title": "Grīdas",
+     "items": [
+      {
+       "code": "10.7.1",
+       "title": "Cementa grīdas klona izbūve",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 20.0,
+       "price_note": null
+      },
+      {
+       "code": "10.7.2",
+       "title": "Grīdas izlīdzināšana ar pašizlīdzinošo maisījumu",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 15.0,
+       "price_note": null
+      },
+      {
+       "code": "10.7.3",
+       "title": "Grīdas flīzēšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 48.0,
+       "price_note": null
+      },
+      {
+       "code": "10.7.4",
+       "title": "Lamināta vai vinila ieklāšana ar pamatni",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 13.0,
+       "price_note": null
+      },
+      {
+       "code": "10.7.5",
+       "title": "Parketa vai masīvkoka dēļu ieklāšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 22.0,
+       "price_note": null
+      },
+      {
+       "code": "10.7.6",
+       "title": "Grīdlīstu montāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 6.5,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "10.8",
+     "title": "Durvis un nobeigums",
+     "items": [
+      {
+       "code": "10.8.1",
+       "title": "Iekšdurvju bloka montāža",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 115.0,
+       "price_note": null
+      },
+      {
+       "code": "10.8.2",
+       "title": "Durvju aiļu apdare",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 50.0,
+       "price_note": null
+      },
+      {
+       "code": "10.8.3",
+       "title": "Galīgā uzkopšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 2.5,
+       "price_note": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "11",
+   "title": "Kāpņu telpu remonts",
+   "description": "Darbi ar iedzīvotāju informēšanu un ikdienas sakopšanu.",
+   "sections": [
+    {
+     "code": "11.1",
+     "title": "Sagatavošana",
+     "items": [
+      {
+       "code": "11.1.1",
+       "title": "Iedzīvotāju informēšana, paziņojumi",
+       "unit": "obj.",
+       "materials": null,
+       "price_type": "included",
+       "price": null,
+       "price_note": "iekļauts"
+      },
+      {
+       "code": "11.1.2",
+       "title": "Grīdu, logu un durvju aizsardzība",
+       "unit": "m²",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 2.0,
+       "price_note": null
+      },
+      {
+       "code": "11.1.3",
+       "title": "Gaismekļu, pastkastīšu demontāža un atpakaļmontāža",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 19.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "11.2",
+     "title": "Virsmu sagatavošana",
+     "items": [
+      {
+       "code": "11.2.1",
+       "title": "Vecās krāsas notīrīšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 5.0,
+       "price_note": null
+      },
+      {
+       "code": "11.2.2",
+       "title": "Plaisu atvēršana un aizpildīšana",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 7.5,
+       "price_note": null
+      },
+      {
+       "code": "11.2.3",
+       "title": "Apmetuma lokāls remonts",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 23.0,
+       "price_note": null
+      },
+      {
+       "code": "11.2.4",
+       "title": "Gruntēšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 2.0,
+       "price_note": null
+      },
+      {
+       "code": "11.2.5",
+       "title": "Špaktelēšana 2 kārtās un slīpēšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 11.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "11.3",
+     "title": "Krāsošana",
+     "items": [
+      {
+       "code": "11.3.1",
+       "title": "Sienu krāsošana 2 kārtās",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 7.5,
+       "price_note": null
+      },
+      {
+       "code": "11.3.2",
+       "title": "Griestu krāsošana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 9.0,
+       "price_note": null
+      },
+      {
+       "code": "11.3.3",
+       "title": "Paneļu krāsošana ar mazgājamu krāsu",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 10.0,
+       "price_note": null
+      },
+      {
+       "code": "11.3.4",
+       "title": "Margu tīrīšana, gruntēšana un krāsošana",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 15.0,
+       "price_note": null
+      },
+      {
+       "code": "11.3.5",
+       "title": "Radiatoru un cauruļu krāsošana",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 31.0,
+       "price_note": null
+      },
+      {
+       "code": "11.3.6",
+       "title": "Durvju un logu aiļu krāsošana",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 44.0,
+       "price_note": null
+      },
+      {
+       "code": "11.3.7",
+       "title": "Ieejas durvju tīrīšana un krāsošana",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 85.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "11.4",
+     "title": "Grīdas un pakāpieni",
+     "items": [
+      {
+       "code": "11.4.1",
+       "title": "Betona pakāpienu remonts",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 31.0,
+       "price_note": null
+      },
+      {
+       "code": "11.4.2",
+       "title": "Pakāpienu apdare ar flīzēm",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 48.0,
+       "price_note": null
+      },
+      {
+       "code": "11.4.3",
+       "title": "Laukumu flīzēšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 48.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "11.5",
+     "title": "Nobeigums",
+     "items": [
+      {
+       "code": "11.5.1",
+       "title": "LED gaismekļu ar kustības sensoru montāža",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 55.0,
+       "price_note": null
+      },
+      {
+       "code": "11.5.2",
+       "title": "Pastkastīšu bloka nomaiņa",
+       "unit": "kompl.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 120.0,
+       "price_note": null
+      },
+      {
+       "code": "11.5.3",
+       "title": "Ikdienas un galīgā uzkopšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 1.5,
+       "price_note": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "12",
+   "title": "Logi un durvis",
+   "description": "PVC un koka logu un durvju montāža, remonts un apkope.",
+   "sections": [
+    {
+     "code": "12.1",
+     "title": "Remonts un apkope",
+     "items": [
+      {
+       "code": "12.1.1",
+       "title": "Logu vai durvju regulēšana",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 31.0,
+       "price_note": null
+      },
+      {
+       "code": "12.1.2",
+       "title": "Blīvgumiju nomaiņa",
+       "unit": "m",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 7.5,
+       "price_note": null
+      },
+      {
+       "code": "12.1.3",
+       "title": "Rokturu un furnitūras nomaiņa",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 25.0,
+       "price_note": null
+      },
+      {
+       "code": "12.1.4",
+       "title": "Eņģu vai mehānisma nomaiņa",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 55.0,
+       "price_note": null
+      },
+      {
+       "code": "12.1.5",
+       "title": "Durvju aizvērēja montāža un regulēšana",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 55.0,
+       "price_note": null
+      },
+      {
+       "code": "12.1.6",
+       "title": "Stikla paketes nomaiņa",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 75.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "12.2",
+     "title": "Montāža un apdare",
+     "items": [
+      {
+       "code": "12.2.1",
+       "title": "PVC loga montāža (līdz 2 m²)",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 95.0,
+       "price_note": null
+      },
+      {
+       "code": "12.2.2",
+       "title": "Ārdurvju bloka montāža",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 170.0,
+       "price_note": null
+      },
+      {
+       "code": "12.2.3",
+       "title": "Iekšējo palodžu montāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 31.0,
+       "price_note": null
+      },
+      {
+       "code": "12.2.4",
+       "title": "Ārējo skārda palodžu montāža",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 22.0,
+       "price_note": null
+      },
+      {
+       "code": "12.2.5",
+       "title": "Aiļu apdare (slīpņi)",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 28.0,
+       "price_note": null
+      },
+      {
+       "code": "12.2.6",
+       "title": "Šuvju hermetizācija ap rāmjiem",
+       "unit": "m",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 7.5,
+       "price_note": null
+      },
+      {
+       "code": "12.2.7",
+       "title": "Moskītu tīklu montāža",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 25.0,
+       "price_note": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": "13",
+   "title": "Teritorijas apsaimniekošana",
+   "description": "Zaļā zona, segumi, ziemas dienests un palīgdarbi.",
+   "sections": [
+    {
+     "code": "13.1",
+     "title": "Sezonas darbi",
+     "items": [
+      {
+       "code": "13.1.1",
+       "title": "Zāliena pļaušana",
+       "unit": "100 m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 10.0,
+       "price_note": null
+      },
+      {
+       "code": "13.1.2",
+       "title": "Dzīvžogu apgriešana",
+       "unit": "m",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 4.5,
+       "price_note": null
+      },
+      {
+       "code": "13.1.3",
+       "title": "Lapu savākšana un izvešana",
+       "unit": "100 m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 7.5,
+       "price_note": null
+      },
+      {
+       "code": "13.1.4",
+       "title": "Krūmu izciršana un apauguma tīrīšana",
+       "unit": "st.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 42.0,
+       "price_note": null
+      },
+      {
+       "code": "13.1.5",
+       "title": "Nezāļu ravēšana",
+       "unit": "st.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 36.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "13.2",
+     "title": "Labiekārtošana",
+     "items": [
+      {
+       "code": "13.2.1",
+       "title": "Zāliena ierīkošana (augsnes sagatavošana, sēšana)",
+       "unit": "m²",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 5.0,
+       "price_note": null
+      },
+      {
+       "code": "13.2.2",
+       "title": "Ruļļu zāliena ieklāšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 6.0,
+       "price_note": null
+      },
+      {
+       "code": "13.2.3",
+       "title": "Dobju ierīkošana un mulčēšana",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 15.0,
+       "price_note": null
+      },
+      {
+       "code": "13.2.4",
+       "title": "Celmu frēzēšana",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 55.0,
+       "price_note": null
+      },
+      {
+       "code": "13.2.5",
+       "title": "Bīstamo koku zāģēšana",
+       "unit": "obj.",
+       "materials": null,
+       "price_type": "on_request",
+       "price": null,
+       "price_note": "pēc tāmes"
+      }
+     ]
+    },
+    {
+     "code": "13.3",
+     "title": "Segumu kopšana",
+     "items": [
+      {
+       "code": "13.3.1",
+       "title": "Bruģa mazgāšana ar augstspiediena iekārtu",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 3.0,
+       "price_note": null
+      },
+      {
+       "code": "13.3.2",
+       "title": "Bruģa šuvju atjaunošana ar kvarca smilti",
+       "unit": "m²",
+       "materials": "ar",
+       "price_type": "fixed",
+       "price": 4.0,
+       "price_note": null
+      },
+      {
+       "code": "13.3.3",
+       "title": "Bruģa lokāla pārlikšana (iesēdumi)",
+       "unit": "m²",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 28.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "13.4",
+     "title": "Ziemas dienests",
+     "items": [
+      {
+       "code": "13.4.1",
+       "title": "Sniega tīrīšana un kaisīšana",
+       "unit": "mēn.",
+       "materials": null,
+       "price_type": "on_request",
+       "price": null,
+       "price_note": "pēc līguma"
+      },
+      {
+       "code": "13.4.2",
+       "title": "Sniega izvešana",
+       "unit": "krava",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 190.0,
+       "price_note": null
+      }
+     ]
+    },
+    {
+     "code": "13.5",
+     "title": "Palīgdarbi un izvešana",
+     "items": [
+      {
+       "code": "13.5.1",
+       "title": "Palīgstrādnieks",
+       "unit": "st.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 36.0,
+       "price_note": null
+      },
+      {
+       "code": "13.5.2",
+       "title": "Būvgružu konteiners 8 m³ ar izvešanu",
+       "unit": "gab.",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 290.0,
+       "price_note": null
+      },
+      {
+       "code": "13.5.3",
+       "title": "Lielgabarīta atkritumu izvešana",
+       "unit": "krava",
+       "materials": "bez",
+       "price_type": "fixed",
+       "price": 190.0,
+       "price_note": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

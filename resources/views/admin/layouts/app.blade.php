@@ -27,6 +27,9 @@
                     <a href="{{ route('admin.pages.index') }}" class="{{ ($activeNav ?? '') === 'pages' ? 'bg-white/10 text-white' : 'border border-white/8 text-white/60 hover:bg-white/8 hover:text-white' }} flex items-center rounded-[1.25rem] px-4 py-3 text-sm font-medium transition">
                         Pages
                     </a>
+                    <a href="{{ route('admin.calculator.index') }}" class="{{ ($activeNav ?? '') === 'calculator' ? 'bg-white/10 text-white' : 'border border-white/8 text-white/60 hover:bg-white/8 hover:text-white' }} flex items-center rounded-[1.25rem] px-4 py-3 text-sm font-medium transition">
+                        Calculator
+                    </a>
                 </nav>
 
                 <div class="mt-auto rounded-[1.5rem] border border-white/10 bg-white/6 p-5 backdrop-blur-sm">

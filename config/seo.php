@@ -61,6 +61,13 @@ return [
             'changefreq' => 'monthly',
             'priority' => '0.9',
         ],
+        '/kalkulators' => [
+            'title' => 'Būvdarbu izmaksu kalkulators 2027 | Cenas par m² | Top Care Group',
+            'description' => 'Aprēķiniet bruģēšanas, fasādes, jumta, vannas istabas un remonta darbu izmaksas tiešsaistē: 288 darbu cenas no Top Care 2027. gada cenrāža. Nosūtiet aprēķinu un saņemiet tāmi.',
+            'h1' => 'Būvdarbu un remonta izmaksu kalkulators',
+            'changefreq' => 'monthly',
+            'priority' => '0.9',
+        ],
         '/galerija' => [
             'page_slug' => 'galerija',
             'title' => 'Galerija | Paveiktie darbi un darba process | Top Care Group',

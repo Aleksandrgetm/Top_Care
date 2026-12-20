@@ -1,6 +1,7 @@
 ﻿<script setup>
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue';
 import SoroBlog from './components/SoroBlog.vue';
+import CalculatorPage from './components/CalculatorPage.vue';
 
 const isMenuOpen = ref(false);
 const isScrolled = ref(false);
@@ -171,6 +172,7 @@ const privacySections = [
 const navigation = [
     { label: 'Sākums', path: '/' },
     { label: 'Pakalpojumi', path: '/pakalpojumi' },
+    { label: 'Kalkulators', path: '/kalkulators' },
     { label: 'Galerija', path: '/galerija' },
     { label: 'Par mums', path: '/par-mums' },
     { label: 'Pirms / Pēc', path: '/pirms-pec' },
@@ -941,7 +943,7 @@ onBeforeUnmount(() => {
                     </div>
                 </a>
 
-                <nav class="hidden items-center gap-7 lg:flex">
+                <nav class="hidden items-center gap-5 whitespace-nowrap lg:flex xl:gap-7">
                     <a
                         v-for="item in navigation"
                         :key="item.path"
@@ -1018,6 +1020,7 @@ onBeforeUnmount(() => {
 
         <main>
             <SoroBlog v-if="currentPath === '/blogs'" />
+            <CalculatorPage v-else-if="currentPath === '/kalkulators'" />
             <template v-else-if="isHomePage">
                 <section id="hero" class="relative isolate flex min-h-screen overflow-hidden bg-[#0b1a16]">
                     <div
@@ -1296,6 +1299,7 @@ onBeforeUnmount(() => {
                             </p>
                             <div class="mt-8 flex flex-wrap gap-3">
                                 <a href="/kontakti" class="rounded-full bg-[#06402B] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#0a5539]">Saņemt bruģēšanas tāmi</a>
+                                <a href="/kalkulators" class="rounded-full border border-[#06402B]/20 px-6 py-3.5 text-sm font-semibold text-[#06402B] transition hover:bg-white">Aprēķināt izmaksas</a>
                                 <a href="https://wa.me/37128842265" class="rounded-full border border-[#06402B]/20 px-6 py-3.5 text-sm font-semibold text-[#06402B] transition hover:bg-white">Sazināties WhatsApp</a>
                             </div>
                         </div>
