@@ -29,6 +29,8 @@
             #app > header, #app > main, #app > footer { max-width: 920px; margin: 0 auto; padding: 1.25rem; font-family: system-ui, sans-serif; color: #12261f; line-height: 1.7; }
             #app > header nav a { margin-right: 1rem; color: #06402b; }
             #app > main img { max-width: 100%; height: auto; }
+            #app > main table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+            #app > main td, #app > main th { border-bottom: 1px solid #dfe8e3; padding: .3rem .4rem; text-align: left; }
         </style>
         @foreach ($jsonLd ?? [] as $schema)
             <script type="application/ld+json">{!! json_encode($schema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) !!}</script>
@@ -39,6 +41,7 @@
             window.TopCarePageContent = @json($pageContent ?? []);
             window.TopCareGalleryImages = @json($galleryImages ?? []);
             window.TopCareBeforeAfterItems = @json($beforeAfterItems ?? []);
+            window.TopCareCalculator = @json($calculator ?? null);
         </script>
 
         @vite(['resources/css/app.css', 'resources/js/app.js'])
@@ -51,6 +54,7 @@
                 <nav>
                     <a href="/pakalpojumi">Pakalpojumi</a>
                     <a href="/pakalpojumi/brugesana">Bruģēšana</a>
+                    <a href="/kalkulators">Kalkulators</a>
                     <a href="/galerija">Galerija</a>
                     <a href="/par-mums">Par mums</a>
                     <a href="/pirms-pec">Pirms / Pēc</a>
@@ -65,6 +69,9 @@
                 @endif
                 @if (! empty($fallback['html']))
                     <article>{!! $fallback['html'] !!}</article>
+                @endif
+                @if (! empty($calculator['categories']))
+                    @include('partials.calculator-pricelist', ['calculator' => $calculator])
                 @endif
             </main>
             <footer>
