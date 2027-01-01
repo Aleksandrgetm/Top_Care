@@ -943,7 +943,7 @@ onBeforeUnmount(() => {
                     </div>
                 </a>
 
-                <nav class="hidden items-center gap-5 whitespace-nowrap lg:flex xl:gap-7">
+                <nav class="hidden items-center gap-7 whitespace-nowrap xl:flex">
                     <a
                         v-for="item in navigation"
                         :key="item.path"
@@ -976,7 +976,7 @@ onBeforeUnmount(() => {
 
                 <button
                     :class="[
-                        'inline-flex h-11 w-11 items-center justify-center rounded-full transition-all duration-300 ease-in-out lg:hidden',
+                        'inline-flex h-11 w-11 items-center justify-center rounded-full transition-all duration-300 ease-in-out xl:hidden',
                         useLightHeader
                             ? 'border border-white/16 bg-white/8 text-white backdrop-blur-sm'
                             : 'border border-[#06402B]/12 bg-white/80 text-[#06402B]',
@@ -992,7 +992,7 @@ onBeforeUnmount(() => {
 
             <div
                 v-if="isMenuOpen"
-                class="border-t border-[#06402B]/8 bg-white/96 px-5 py-4 shadow-[0_18px_60px_rgba(6,64,43,0.12)] backdrop-blur-xl transition-all duration-300 ease-in-out lg:hidden"
+                class="border-t border-[#06402B]/8 bg-white/96 px-5 py-4 shadow-[0_18px_60px_rgba(6,64,43,0.12)] backdrop-blur-xl transition-all duration-300 ease-in-out xl:hidden"
             >
                 <div class="mx-auto flex max-w-[1320px] flex-col gap-2">
                     <a

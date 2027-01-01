@@ -9,6 +9,7 @@ use App\Models\CalculatorItem;
 use App\Models\CalculatorSection;
 use App\Models\User;
 use App\Support\Calculator;
+use App\Support\CalculatorPdf;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Mail;
 use Tests\TestCase;
@@ -105,6 +106,41 @@ class CalculatorTest extends TestCase
                 && str_contains($mail->data['message'], 'Jūrmala, pavasarī');
         });
         Mail::assertSent(ContactAutoReplyMail::class, fn ($mail) => $mail->hasTo('janis@example.com'));
+    }
+
+    public function test_selection_can_be_downloaded_as_pdf(): void
+    {
+        $response = $this->postJson('/kalkulators/pdf', [
+            'with_vat' => true,
+            'items' => [
+                ['id' => $this->item('9.8.5')->id, 'quantity' => 1.5],
+                ['id' => $this->item('4.3.3')->id, 'quantity' => 1],
+            ],
+        ])->assertOk()->assertHeader('Content-Type', 'application/pdf');
+
+        $this->assertStringStartsWith('%PDF-', $response->getContent());
+        $this->assertStringContainsString('attachment; filename="top-care-aprekins-', $response->headers->get('Content-Disposition'));
+    }
+
+    public function test_pdf_contains_the_estimate(): void
+    {
+        $estimate = Calculator::estimate([
+            $this->item('9.8.5')->id => 1.5,
+            $this->item('4.3.3')->id => 1,
+        ], 21);
+
+        $html = CalculatorPdf::html($estimate, Calculator::settings(), true);
+
+        foreach (['Dušas trapa vai līnijteknes montāža', '1,5', '210,00 €', '254,10 €', 'pēc tāmes'] as $text) {
+            $this->assertStringContainsString($text, $html);
+        }
+        $this->assertStringNotContainsString('Kopā ar PVN', CalculatorPdf::html($estimate, Calculator::settings(), false));
+    }
+
+    public function test_pdf_needs_a_selection(): void
+    {
+        $this->postJson('/kalkulators/pdf', ['items' => []])->assertStatus(422)->assertJsonValidationErrors(['items']);
+        $this->postJson('/kalkulators/pdf', ['items' => [['id' => 999999, 'quantity' => 1]]])->assertStatus(422);
     }
 
     public function test_request_validation_returns_json_errors(): void

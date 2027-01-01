@@ -102,6 +102,48 @@ const clearAll = () => {
     if (window.confirm('Notīrīt visu aprēķinu?')) quantities.value = {};
 };
 
+const requestHeaders = (accept) => ({ 'Content-Type': 'application/json', Accept: accept, 'X-CSRF-TOKEN': csrfToken });
+const selectionPayload = () => ({
+    with_vat: withVat.value,
+    items: selected.value.map((item) => ({ id: item.id, quantity: qty(item) })),
+});
+
+const downloading = ref(false);
+const downloadError = ref('');
+
+const downloadPdf = async () => {
+    downloadError.value = '';
+    downloading.value = true;
+    try {
+        const response = await fetch('/kalkulators/pdf', {
+            method: 'POST',
+            headers: requestHeaders('application/pdf, application/json'),
+            body: JSON.stringify(selectionPayload()),
+        });
+        if (!response.ok) {
+            const result = await response.json().catch(() => ({}));
+            downloadError.value = response.status === 422 && result.message
+                ? result.message
+                : 'Neizdevās sagatavot PDF. Lūdzu, pārlādējiet lapu un mēģiniet vēlreiz.';
+            return;
+        }
+        const name = response.headers.get('Content-Disposition')?.match(/filename="([^"]+)"/)?.[1] ?? 'top-care-aprekins.pdf';
+        const url = URL.createObjectURL(await response.blob());
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = name;
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 10000);
+    } catch {
+        downloadError.value = 'Neizdevās lejupielādēt PDF. Pārbaudiet interneta savienojumu.';
+    } finally {
+        downloading.value = false;
+        if (downloadError.value) goToSummary();
+    }
+};
+
 const goToSummary = () => document.getElementById('kalkulatora-kopsavilkums')?.scrollIntoView({ behavior: 'smooth' });
 
 const submit = async () => {
@@ -118,11 +160,10 @@ const submit = async () => {
     try {
         const response = await fetch('/kalkulators/pieprasijums', {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json', Accept: 'application/json', 'X-CSRF-TOKEN': csrfToken },
+            headers: requestHeaders('application/json'),
             body: JSON.stringify({
                 ...form.value,
-                with_vat: withVat.value,
-                items: selected.value.map((item) => ({ id: item.id, quantity: qty(item) })),
+                ...selectionPayload(),
             }),
         });
         const result = await response.json().catch(() => ({}));
@@ -289,7 +330,7 @@ const submit = async () => {
                 </div>
             </section>
 
-            <section id="kalkulatora-kopsavilkums" class="mt-12 grid gap-8 lg:grid-cols-[1.1fr_1fr]">
+            <section id="kalkulatora-kopsavilkums" class="mt-12 scroll-mt-56 grid gap-8 lg:grid-cols-[1.1fr_1fr]">
                 <div class="rounded-[1.8rem] bg-white p-6 shadow-[0_20px_55px_rgba(6,64,43,0.05)] sm:p-8">
                     <h2 class="text-2xl font-semibold text-[#12261f]">Jūsu aprēķins</h2>
                     <p v-if="!selected.length" class="mt-4 text-sm text-[#5c6d66]">Ievadiet apjomu pie vajadzīgajiem darbiem, un tie parādīsies šeit.</p>
@@ -313,10 +354,18 @@ const submit = async () => {
                     <label class="mt-4 flex items-center gap-2 text-sm"><input v-model="withVat" type="checkbox"> Rādīt summu ar PVN {{ vatRate }}%</label>
                     <p v-if="onRequestCount" class="mt-3 text-xs text-[#7a5d00]">{{ onRequestCount }} darbu cenu noteiksim tāmē pēc apsekošanas.</p>
                     <p class="mt-4 text-xs leading-5 text-[#60716a]">{{ settings.disclaimer }}</p>
+                    <button
+                        v-if="selected.length"
+                        type="button"
+                        :disabled="downloading"
+                        class="mt-6 w-full rounded-full border border-[#06402B]/25 px-6 py-3.5 text-sm font-semibold text-[#06402B] transition hover:bg-[#f2f6f3] disabled:opacity-60"
+                        @click="downloadPdf"
+                    >{{ downloading ? 'Sagatavo PDF…' : 'Lejupielādēt aprēķinu (PDF)' }}</button>
+                    <p v-if="downloadError" role="alert" class="mt-3 text-sm text-[#a12626]">{{ downloadError }}</p>
                 </div>
 
                 <form class="rounded-[1.8rem] bg-[#06402B] p-6 text-white sm:p-8" novalidate @submit.prevent="submit">
-                    <h2 class="text-2xl font-semibold">Nosūtīt aprēķinu un saņemt tāmi</h2>
+                    <h2 class="text-2xl font-semibold text-white">Nosūtīt aprēķinu un saņemt tāmi</h2>
                     <p class="mt-2 text-sm text-white/75">Aprēķins tiks nosūtīts mums. Sazināsimies, precizēsim darbus un vienosimies par bezmaksas apsekošanu.</p>
                     <div class="mt-6 grid gap-4">
                         <label class="text-sm">Vārds *
@@ -353,6 +402,7 @@ const submit = async () => {
                 </div>
                 <div class="flex items-center gap-2">
                     <button type="button" class="rounded-full border border-white/20 px-4 py-2.5 text-sm hover:bg-white/10" @click="clearAll">Notīrīt</button>
+                    <button type="button" :disabled="downloading" aria-label="Lejupielādēt aprēķinu PDF formātā" class="rounded-full border border-white/20 px-4 py-2.5 text-sm hover:bg-white/10 disabled:opacity-60" @click="downloadPdf">PDF</button>
                     <button type="button" class="rounded-full bg-[#BFD730] px-5 py-2.5 text-sm font-semibold text-[#0f241d]" @click="goToSummary">Nosūtīt aprēķinu</button>
                 </div>
             </div>

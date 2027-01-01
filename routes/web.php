@@ -117,6 +117,10 @@ Route::post('/kalkulators/pieprasijums', [CalculatorRequestController::class, 's
     ->middleware('throttle:5,1')
     ->name('calculator.request');
 
+Route::post('/kalkulators/pdf', [CalculatorRequestController::class, 'pdf'])
+    ->middleware('throttle:20,1')
+    ->name('calculator.pdf');
+
 Route::get('/dev/test-mail', [ContactController::class, 'testMail'])
     ->name('dev.test-mail');
 

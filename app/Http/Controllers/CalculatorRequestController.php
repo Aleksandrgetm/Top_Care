@@ -5,14 +5,42 @@ namespace App\Http\Controllers;
 use App\Mail\ContactAutoReplyMail;
 use App\Mail\NewContactRequestMail;
 use App\Support\Calculator;
+use App\Support\CalculatorPdf;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Http\Response;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 
-/** "Nosūtīt aprēķinu": recalculates the estimate on the server and emails it to Top Care. */
+/** Recalculates the visitor's selection on the server, then emails it to Top Care or returns it as a PDF. */
 class CalculatorRequestController extends Controller
 {
+    private const ITEM_RULES = [
+        'with_vat' => ['nullable', 'boolean'],
+        'items' => ['required', 'array', 'min:1', 'max:300'],
+        'items.*.id' => ['required', 'integer'],
+        'items.*.quantity' => ['required', 'numeric', 'gt:0', 'max:1000000'],
+    ];
+
+    public function pdf(Request $request): Response|JsonResponse
+    {
+        $data = $request->validate(self::ITEM_RULES, [
+            'items.required' => 'Lūdzu, izvēlieties vismaz vienu darbu.',
+        ]);
+
+        $settings = Calculator::settings();
+        $estimate = Calculator::estimate($this->quantities($data['items']), (float) $settings['vat_rate']);
+
+        if ($estimate['lines'] === [] && $estimate['on_request'] === []) {
+            return $this->itemsUnavailable();
+        }
+
+        return response(CalculatorPdf::render($estimate, $settings, $request->boolean('with_vat')), 200, [
+            'Content-Type' => 'application/pdf',
+            'Content-Disposition' => 'attachment; filename="top-care-aprekins-'.now()->format('Y-m-d').'.pdf"',
+        ]);
+    }
+
     public function submit(Request $request): JsonResponse
     {
         $data = $request->validate([
@@ -20,10 +48,7 @@ class CalculatorRequestController extends Controller
             'phone' => ['required', 'string', 'max:50'],
             'email' => ['nullable', 'email:rfc', 'max:255'],
             'comment' => ['nullable', 'string', 'max:3000'],
-            'with_vat' => ['nullable', 'boolean'],
-            'items' => ['required', 'array', 'min:1', 'max:300'],
-            'items.*.id' => ['required', 'integer'],
-            'items.*.quantity' => ['required', 'numeric', 'gt:0', 'max:1000000'],
+            ...self::ITEM_RULES,
         ], [
             'name.required' => 'Lūdzu, ievadiet savu vārdu.',
             'phone.required' => 'Lūdzu, ievadiet tālruņa numuru.',
@@ -31,20 +56,11 @@ class CalculatorRequestController extends Controller
             'items.required' => 'Lūdzu, izvēlieties vismaz vienu darbu.',
         ]);
 
-        $quantities = [];
-        foreach ($data['items'] as $item) {
-            $quantities[(int) $item['id']] = (float) $item['quantity'];
-        }
-
         $vatRate = (float) Calculator::settings()['vat_rate'];
-        $estimate = Calculator::estimate($quantities, $vatRate);
+        $estimate = Calculator::estimate($this->quantities($data['items']), $vatRate);
 
         if ($estimate['lines'] === [] && $estimate['on_request'] === []) {
-            return response()->json([
-                'success' => false,
-                'message' => 'Izvēlētie darbi vairs nav pieejami. Lūdzu, pārlādējiet lapu.',
-                'errors' => ['items' => ['Izvēlētie darbi vairs nav pieejami.']],
-            ], 422);
+            return $this->itemsUnavailable();
         }
 
         $mailData = [
@@ -81,5 +97,25 @@ class CalculatorRequestController extends Controller
             'message' => 'Paldies! Aprēķins nosūtīts. Mēs sazināsimies ar Jums, lai precizētu darbus un sagatavotu tāmi.',
             'total' => $estimate['net'],
         ]);
+    }
+
+    /** @return array<int, float> item id => quantity */
+    private function quantities(array $items): array
+    {
+        $quantities = [];
+        foreach ($items as $item) {
+            $quantities[(int) $item['id']] = (float) $item['quantity'];
+        }
+
+        return $quantities;
+    }
+
+    private function itemsUnavailable(): JsonResponse
+    {
+        return response()->json([
+            'success' => false,
+            'message' => 'Izvēlētie darbi vairs nav pieejami. Lūdzu, pārlādējiet lapu.',
+            'errors' => ['items' => ['Izvēlētie darbi vairs nav pieejami.']],
+        ], 422);
     }
 }
