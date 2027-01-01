@@ -41,11 +41,13 @@ class SoroBlog
      */
     public function article(string $slug): array|false|null
     {
-        if (! preg_match('/^[a-z0-9][a-z0-9-]{0,190}$/', $slug)) {
+        // Soro slugs can contain Latvian letters, e.g. "bruģesanas-…".
+        if (! preg_match('/^[\p{Ll}\p{N}][\p{Ll}\p{N}-]{0,190}$/Du', $slug)) {
             return false;
         }
 
-        return $this->remember('soro.article.'.$slug, function () use ($slug) {
+        // Hashed: MySQL's cache table treats "ģ" and "g" as the same key.
+        return $this->remember('soro.article.'.sha1($slug), function () use ($slug) {
             $response = $this->request('/articles/'.rawurlencode($slug));
 
             if ($response === null) {
