@@ -30,7 +30,7 @@ Route::get('/sitemap.xml', function (SoroBlog $blog) {
 
     foreach ($blog->articles() ?? [] as $article) {
         $urls->push([
-            'loc' => Seo::url('/blogs').'?post='.$article['slug'],
+            'loc' => Seo::articleUrl($article['slug']),
             'lastmod' => isset($article['isoDate']) ? substr((string) $article['isoDate'], 0, 10) : null,
             'changefreq' => 'monthly',
             'priority' => '0.6',

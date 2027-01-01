@@ -55,6 +55,22 @@ class BlogPageTest extends TestCase
             ->assertDontSee('onclick', false);
     }
 
+    public function test_article_with_latvian_letters_in_its_slug(): void
+    {
+        $slug = 'bruģesanas-uznemumi-riga-atsauksmes';
+        $encoded = rawurlencode($slug);
+        Http::fake([
+            self::API.'/articles/'.$encoded => Http::response(['slug' => $slug, 'title' => 'Bruģēšanas uzņēmumi', 'content' => '<p>Teksts</p>']),
+            self::API.'/articles/*' => Http::response(['error' => 'not found'], 404),
+            self::API.'/articles?page=1' => Http::response(['page' => 1, 'totalPages' => 1, 'articles' => [['slug' => $slug]]]),
+        ]);
+
+        $this->get('/blogs?post='.$encoded)->assertOk()
+            ->assertSee('<link rel="canonical" href="https://topcare.lv/blogs?post='.$encoded.'">', false);
+        $this->get('/sitemap.xml')->assertSee('<loc>https://topcare.lv/blogs?post='.$encoded.'</loc>', false);
+        $this->get('/blogs?post=brugesanas-uznemumi-riga-atsauksmes')->assertNotFound();
+    }
+
     public function test_unknown_or_malformed_article_is_404(): void
     {
         $this->fakeSoro();

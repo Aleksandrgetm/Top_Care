@@ -12,6 +12,11 @@ class Seo
         return config('seo.base_url').($path === '/' ? '/' : $path);
     }
 
+    public static function articleUrl(string $slug): string
+    {
+        return self::url('/blogs').'?post='.rawurlencode($slug);
+    }
+
     /** @return array<string, mixed> */
     public static function forPage(string $path, array $meta): array
     {
@@ -66,8 +71,7 @@ class Seo
     /** @return array<string, mixed> */
     public static function forArticle(array $article): array
     {
-        $slug = $article['slug'];
-        $url = self::url('/blogs').'?post='.$slug;
+        $url = self::articleUrl($article['slug']);
         $title = (string) ($article['title'] ?? '');
         $description = Str::limit(trim(strip_tags((string) ($article['excerpt'] ?? ''))), 160, '…');
         $image = is_string($article['image'] ?? null) ? $article['image'] : self::url(config('seo.og_image'));
